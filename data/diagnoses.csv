@@ -1,0 +1,2201 @@
+DiagnosisID,AppointmentID,ICDCode,DiagnosisName,Severity,IsChronic,IsPrimary
+1,47,E11,Type 2 diabetes mellitus,3,true,true
+2,424,E78,Disorders of lipoprotein metabolism,2,true,true
+3,424,E11,Type 2 diabetes mellitus,5,true,false
+4,531,E11,Type 2 diabetes mellitus,2,true,true
+5,1338,I20,Angina pectoris,5,true,true
+6,510,E11,Type 2 diabetes mellitus,5,true,true
+7,510,R07,Chest pain,5,false,false
+8,196,R07,Chest pain,3,false,true
+9,494,S93,Sprain of ankle,1,false,true
+10,29,S93,Sprain of ankle,1,false,true
+11,509,I20,Angina pectoris,1,true,true
+12,648,E11,Type 2 diabetes mellitus,5,true,true
+13,15,J45,Asthma,1,true,true
+14,1316,E78,Disorders of lipoprotein metabolism,4,true,true
+15,706,I20,Angina pectoris,2,true,true
+16,1433,R07,Chest pain,2,false,true
+17,736,J06,Acute upper respiratory infection,2,false,true
+18,112,Z00,General medical exam,1,false,true
+19,1328,I10,Essential (primary) hypertension,4,true,true
+20,1046,J06,Acute upper respiratory infection,2,false,true
+21,459,R07,Chest pain,4,false,true
+22,459,M54,Low back pain,1,false,false
+23,1351,I20,Angina pectoris,5,true,true
+24,1280,M54,Low back pain,5,false,true
+25,1280,J45,Asthma,2,true,false
+26,1220,M54,Low back pain,5,false,true
+27,584,M54,Low back pain,5,false,true
+28,73,J06,Acute upper respiratory infection,4,false,true
+29,312,S93,Sprain of ankle,2,false,true
+30,312,I20,Angina pectoris,5,true,false
+31,312,R07,Chest pain,1,false,false
+32,413,I20,Angina pectoris,1,true,true
+33,413,J45,Asthma,1,true,false
+34,345,M54,Low back pain,3,false,true
+35,1043,Z00,General medical exam,2,false,true
+36,1235,Z00,General medical exam,2,false,true
+37,1235,E11,Type 2 diabetes mellitus,2,true,false
+38,797,M54,Low back pain,1,false,true
+39,797,Z00,General medical exam,1,false,false
+40,1459,J06,Acute upper respiratory infection,2,false,true
+41,1049,E11,Type 2 diabetes mellitus,5,true,true
+42,1372,M54,Low back pain,1,false,true
+43,501,I10,Essential (primary) hypertension,1,true,true
+44,501,S93,Sprain of ankle,3,false,false
+45,373,J06,Acute upper respiratory infection,2,false,true
+46,825,E11,Type 2 diabetes mellitus,3,true,true
+47,825,E78,Disorders of lipoprotein metabolism,4,true,false
+48,344,R07,Chest pain,3,false,true
+49,1201,M54,Low back pain,2,false,true
+50,1452,E78,Disorders of lipoprotein metabolism,2,true,true
+51,8,M54,Low back pain,4,false,true
+52,8,J45,Asthma,3,true,false
+53,36,I20,Angina pectoris,1,true,true
+54,228,J06,Acute upper respiratory infection,1,false,true
+55,546,I10,Essential (primary) hypertension,5,true,true
+56,546,J45,Asthma,3,true,false
+57,1144,E11,Type 2 diabetes mellitus,3,true,true
+58,83,I20,Angina pectoris,2,true,true
+59,324,I10,Essential (primary) hypertension,4,true,true
+60,1368,R07,Chest pain,5,false,true
+61,1368,E11,Type 2 diabetes mellitus,4,true,false
+62,945,M54,Low back pain,4,false,true
+63,256,I20,Angina pectoris,4,true,true
+64,692,I20,Angina pectoris,2,true,true
+65,692,J06,Acute upper respiratory infection,4,false,false
+66,692,J45,Asthma,2,true,false
+67,366,M54,Low back pain,4,false,true
+68,849,R07,Chest pain,5,false,true
+69,1242,J06,Acute upper respiratory infection,1,false,true
+70,239,E78,Disorders of lipoprotein metabolism,5,true,true
+71,1064,E11,Type 2 diabetes mellitus,3,true,true
+72,612,R07,Chest pain,4,false,true
+73,612,I20,Angina pectoris,1,true,false
+74,169,E11,Type 2 diabetes mellitus,2,true,true
+75,915,I20,Angina pectoris,5,true,true
+76,915,M54,Low back pain,5,false,false
+77,1386,R07,Chest pain,2,false,true
+78,1187,R07,Chest pain,1,false,true
+79,1214,I10,Essential (primary) hypertension,3,true,true
+80,132,R07,Chest pain,5,false,true
+81,132,S93,Sprain of ankle,3,false,false
+82,486,M54,Low back pain,2,false,true
+83,818,I20,Angina pectoris,4,true,true
+84,269,I20,Angina pectoris,5,true,true
+85,1438,S93,Sprain of ankle,5,false,true
+86,776,E78,Disorders of lipoprotein metabolism,1,true,true
+87,876,Z00,General medical exam,2,false,true
+88,114,E78,Disorders of lipoprotein metabolism,3,true,true
+89,114,I10,Essential (primary) hypertension,3,true,false
+90,1489,M54,Low back pain,5,false,true
+91,1125,M54,Low back pain,4,false,true
+92,790,I10,Essential (primary) hypertension,5,true,true
+93,790,E11,Type 2 diabetes mellitus,2,true,false
+94,790,R07,Chest pain,2,false,false
+95,1241,I10,Essential (primary) hypertension,2,true,true
+96,1212,R07,Chest pain,1,false,true
+97,1071,R07,Chest pain,4,false,true
+98,410,M54,Low back pain,2,false,true
+99,410,Z00,General medical exam,3,false,false
+100,1461,I20,Angina pectoris,1,true,true
+101,1161,S93,Sprain of ankle,3,false,true
+102,1161,E11,Type 2 diabetes mellitus,5,true,false
+103,666,M54,Low back pain,3,false,true
+104,666,E11,Type 2 diabetes mellitus,2,true,false
+105,528,E11,Type 2 diabetes mellitus,3,true,true
+106,974,R07,Chest pain,1,false,true
+107,974,M54,Low back pain,4,false,false
+108,934,R07,Chest pain,2,false,true
+109,1483,I10,Essential (primary) hypertension,4,true,true
+110,368,M54,Low back pain,3,false,true
+111,368,S93,Sprain of ankle,1,false,false
+112,1377,Z00,General medical exam,2,false,true
+113,317,I20,Angina pectoris,4,true,true
+114,317,I10,Essential (primary) hypertension,3,true,false
+115,1219,J45,Asthma,2,true,true
+116,1219,R07,Chest pain,1,false,false
+117,118,Z00,General medical exam,3,false,true
+118,118,I10,Essential (primary) hypertension,2,true,false
+119,3,J06,Acute upper respiratory infection,2,false,true
+120,360,J06,Acute upper respiratory infection,2,false,true
+121,360,M54,Low back pain,2,false,false
+122,355,J45,Asthma,1,true,true
+123,1458,M54,Low back pain,5,false,true
+124,1383,E11,Type 2 diabetes mellitus,2,true,true
+125,1222,I20,Angina pectoris,4,true,true
+126,810,E11,Type 2 diabetes mellitus,2,true,true
+127,1422,I10,Essential (primary) hypertension,2,true,true
+128,421,R07,Chest pain,2,false,true
+129,884,S93,Sprain of ankle,1,false,true
+130,816,J06,Acute upper respiratory infection,2,false,true
+131,290,S93,Sprain of ankle,1,false,true
+132,289,J06,Acute upper respiratory infection,3,false,true
+133,350,R07,Chest pain,5,false,true
+134,350,Z00,General medical exam,5,false,false
+135,983,J45,Asthma,4,true,true
+136,983,J06,Acute upper respiratory infection,4,false,false
+137,983,M54,Low back pain,2,false,false
+138,796,J45,Asthma,3,true,true
+139,570,Z00,General medical exam,2,false,true
+140,87,I10,Essential (primary) hypertension,4,true,true
+141,87,M54,Low back pain,3,false,false
+142,946,R07,Chest pain,4,false,true
+143,710,Z00,General medical exam,2,false,true
+144,710,E11,Type 2 diabetes mellitus,1,true,false
+145,249,R07,Chest pain,1,false,true
+146,379,S93,Sprain of ankle,5,false,true
+147,938,J06,Acute upper respiratory infection,5,false,true
+148,938,I10,Essential (primary) hypertension,2,true,false
+149,40,M54,Low back pain,2,false,true
+150,813,I10,Essential (primary) hypertension,5,true,true
+151,1000,R07,Chest pain,2,false,true
+152,1000,E11,Type 2 diabetes mellitus,5,true,false
+153,724,E78,Disorders of lipoprotein metabolism,5,true,true
+154,347,I20,Angina pectoris,3,true,true
+155,497,J06,Acute upper respiratory infection,2,false,true
+156,1250,J45,Asthma,2,true,true
+157,326,M54,Low back pain,1,false,true
+158,1120,Z00,General medical exam,4,false,true
+159,727,R07,Chest pain,1,false,true
+160,175,E78,Disorders of lipoprotein metabolism,2,true,true
+161,175,J45,Asthma,3,true,false
+162,824,E78,Disorders of lipoprotein metabolism,1,true,true
+163,824,I10,Essential (primary) hypertension,1,true,false
+164,824,R07,Chest pain,1,false,false
+165,978,I10,Essential (primary) hypertension,3,true,true
+166,978,E11,Type 2 diabetes mellitus,2,true,false
+167,400,Z00,General medical exam,1,false,true
+168,400,E11,Type 2 diabetes mellitus,2,true,false
+169,6,E11,Type 2 diabetes mellitus,4,true,true
+170,288,R07,Chest pain,1,false,true
+171,288,E78,Disorders of lipoprotein metabolism,5,true,false
+172,1091,J06,Acute upper respiratory infection,3,false,true
+173,760,E11,Type 2 diabetes mellitus,5,true,true
+174,551,I20,Angina pectoris,3,true,true
+175,1249,R07,Chest pain,2,false,true
+176,1062,Z00,General medical exam,5,false,true
+177,695,J45,Asthma,5,true,true
+178,1367,E11,Type 2 diabetes mellitus,2,true,true
+179,1367,J06,Acute upper respiratory infection,3,false,false
+180,561,I10,Essential (primary) hypertension,3,true,true
+181,959,I10,Essential (primary) hypertension,5,true,true
+182,651,I10,Essential (primary) hypertension,1,true,true
+183,1261,I10,Essential (primary) hypertension,3,true,true
+184,1267,S93,Sprain of ankle,3,false,true
+185,1267,E78,Disorders of lipoprotein metabolism,1,true,false
+186,74,R07,Chest pain,3,false,true
+187,1325,S93,Sprain of ankle,4,false,true
+188,194,M54,Low back pain,4,false,true
+189,939,I20,Angina pectoris,5,true,true
+190,627,E78,Disorders of lipoprotein metabolism,3,true,true
+191,473,E78,Disorders of lipoprotein metabolism,3,true,true
+192,1374,Z00,General medical exam,1,false,true
+193,1374,S93,Sprain of ankle,5,false,false
+194,649,J45,Asthma,4,true,true
+195,649,I10,Essential (primary) hypertension,2,true,false
+196,591,Z00,General medical exam,5,false,true
+197,333,Z00,General medical exam,3,false,true
+198,197,I10,Essential (primary) hypertension,2,true,true
+199,197,R07,Chest pain,2,false,false
+200,1136,I20,Angina pectoris,1,true,true
+201,309,S93,Sprain of ankle,5,false,true
+202,309,I20,Angina pectoris,1,true,false
+203,701,R07,Chest pain,3,false,true
+204,701,I10,Essential (primary) hypertension,3,true,false
+205,665,J06,Acute upper respiratory infection,4,false,true
+206,665,R07,Chest pain,2,false,false
+207,665,J45,Asthma,5,true,false
+208,987,M54,Low back pain,5,false,true
+209,827,S93,Sprain of ankle,3,false,true
+210,432,E11,Type 2 diabetes mellitus,2,true,true
+211,1253,Z00,General medical exam,3,false,true
+212,1385,R07,Chest pain,4,false,true
+213,1385,I20,Angina pectoris,3,true,false
+214,1121,M54,Low back pain,4,false,true
+215,1311,J06,Acute upper respiratory infection,5,false,true
+216,1311,E78,Disorders of lipoprotein metabolism,4,true,false
+217,1304,I20,Angina pectoris,3,true,true
+218,1467,I10,Essential (primary) hypertension,4,true,true
+219,305,S93,Sprain of ankle,2,false,true
+220,102,E78,Disorders of lipoprotein metabolism,3,true,true
+221,66,I10,Essential (primary) hypertension,4,true,true
+222,66,J06,Acute upper respiratory infection,2,false,false
+223,1112,E78,Disorders of lipoprotein metabolism,5,true,true
+224,1112,Z00,General medical exam,2,false,false
+225,328,I10,Essential (primary) hypertension,1,true,true
+226,10,I20,Angina pectoris,4,true,true
+227,900,I20,Angina pectoris,5,true,true
+228,900,R07,Chest pain,5,false,false
+229,1151,I10,Essential (primary) hypertension,2,true,true
+230,521,E78,Disorders of lipoprotein metabolism,5,true,true
+231,521,M54,Low back pain,5,false,false
+232,116,I20,Angina pectoris,3,true,true
+233,1272,J06,Acute upper respiratory infection,5,false,true
+234,1272,J45,Asthma,1,true,false
+235,1085,E78,Disorders of lipoprotein metabolism,1,true,true
+236,1366,I10,Essential (primary) hypertension,3,true,true
+237,349,M54,Low back pain,2,false,true
+238,60,E78,Disorders of lipoprotein metabolism,5,true,true
+239,60,M54,Low back pain,3,false,false
+240,60,I20,Angina pectoris,1,true,false
+241,921,M54,Low back pain,2,false,true
+242,1497,E11,Type 2 diabetes mellitus,5,true,true
+243,1497,Z00,General medical exam,4,false,false
+244,678,E11,Type 2 diabetes mellitus,5,true,true
+245,107,M54,Low back pain,2,false,true
+246,1231,M54,Low back pain,4,false,true
+247,699,S93,Sprain of ankle,3,false,true
+248,122,I10,Essential (primary) hypertension,1,true,true
+249,122,S93,Sprain of ankle,1,false,false
+250,122,Z00,General medical exam,5,false,false
+251,1012,J45,Asthma,4,true,true
+252,1012,E78,Disorders of lipoprotein metabolism,1,true,false
+253,436,R07,Chest pain,4,false,true
+254,105,R07,Chest pain,1,false,true
+255,105,I10,Essential (primary) hypertension,2,true,false
+256,268,I10,Essential (primary) hypertension,1,true,true
+257,995,E78,Disorders of lipoprotein metabolism,4,true,true
+258,1217,J06,Acute upper respiratory infection,5,false,true
+259,234,I10,Essential (primary) hypertension,2,true,true
+260,1134,E78,Disorders of lipoprotein metabolism,4,true,true
+261,645,J45,Asthma,3,true,true
+262,401,Z00,General medical exam,4,false,true
+263,401,E11,Type 2 diabetes mellitus,1,true,false
+264,101,M54,Low back pain,3,false,true
+265,101,S93,Sprain of ankle,5,false,false
+266,141,J06,Acute upper respiratory infection,1,false,true
+267,141,I10,Essential (primary) hypertension,3,true,false
+268,844,E11,Type 2 diabetes mellitus,5,true,true
+269,1035,Z00,General medical exam,3,false,true
+270,109,I20,Angina pectoris,2,true,true
+271,965,R07,Chest pain,4,false,true
+272,905,I10,Essential (primary) hypertension,5,true,true
+273,718,S93,Sprain of ankle,2,false,true
+274,764,J06,Acute upper respiratory infection,2,false,true
+275,1382,R07,Chest pain,2,false,true
+276,1499,J45,Asthma,3,true,true
+277,774,S93,Sprain of ankle,1,false,true
+278,732,I10,Essential (primary) hypertension,3,true,true
+279,185,R07,Chest pain,4,false,true
+280,893,I10,Essential (primary) hypertension,1,true,true
+281,893,E78,Disorders of lipoprotein metabolism,3,true,false
+282,214,S93,Sprain of ankle,4,false,true
+283,792,I10,Essential (primary) hypertension,5,true,true
+284,652,E11,Type 2 diabetes mellitus,2,true,true
+285,143,I10,Essential (primary) hypertension,1,true,true
+286,254,I10,Essential (primary) hypertension,2,true,true
+287,254,R07,Chest pain,3,false,false
+288,331,Z00,General medical exam,1,false,true
+289,989,I10,Essential (primary) hypertension,2,true,true
+290,989,S93,Sprain of ankle,4,false,false
+291,367,M54,Low back pain,1,false,true
+292,723,M54,Low back pain,3,false,true
+293,723,I20,Angina pectoris,1,true,false
+294,723,E78,Disorders of lipoprotein metabolism,4,true,false
+295,536,J06,Acute upper respiratory infection,4,false,true
+296,1078,J45,Asthma,4,true,true
+297,442,R07,Chest pain,2,false,true
+298,1409,R07,Chest pain,3,false,true
+299,1185,I10,Essential (primary) hypertension,1,true,true
+300,492,R07,Chest pain,1,false,true
+301,853,J45,Asthma,3,true,true
+302,853,M54,Low back pain,3,false,false
+303,1032,R07,Chest pain,5,false,true
+304,895,I10,Essential (primary) hypertension,2,true,true
+305,1163,E78,Disorders of lipoprotein metabolism,5,true,true
+306,707,I10,Essential (primary) hypertension,3,true,true
+307,707,E11,Type 2 diabetes mellitus,4,true,false
+308,505,I10,Essential (primary) hypertension,5,true,true
+309,1113,R07,Chest pain,5,false,true
+310,1113,E78,Disorders of lipoprotein metabolism,5,true,false
+311,1475,I20,Angina pectoris,5,true,true
+312,1475,Z00,General medical exam,2,false,false
+313,370,J45,Asthma,5,true,true
+314,370,I20,Angina pectoris,2,true,false
+315,1066,Z00,General medical exam,5,false,true
+316,1190,S93,Sprain of ankle,5,false,true
+317,897,S93,Sprain of ankle,3,false,true
+318,717,Z00,General medical exam,1,false,true
+319,717,J45,Asthma,5,true,false
+320,1082,R07,Chest pain,3,false,true
+321,1456,Z00,General medical exam,2,false,true
+322,668,Z00,General medical exam,1,false,true
+323,535,R07,Chest pain,3,false,true
+324,155,M54,Low back pain,2,false,true
+325,684,E11,Type 2 diabetes mellitus,2,true,true
+326,684,J06,Acute upper respiratory infection,3,false,false
+327,63,S93,Sprain of ankle,5,false,true
+328,63,Z00,General medical exam,5,false,false
+329,223,I10,Essential (primary) hypertension,5,true,true
+330,223,S93,Sprain of ankle,4,false,false
+331,223,Z00,General medical exam,2,false,false
+332,297,E11,Type 2 diabetes mellitus,4,true,true
+333,164,I10,Essential (primary) hypertension,2,true,true
+334,164,J45,Asthma,2,true,false
+335,145,M54,Low back pain,5,false,true
+336,579,E78,Disorders of lipoprotein metabolism,5,true,true
+337,1479,M54,Low back pain,2,false,true
+338,1479,R07,Chest pain,5,false,false
+339,1398,I20,Angina pectoris,3,true,true
+340,1398,I10,Essential (primary) hypertension,4,true,false
+341,673,E11,Type 2 diabetes mellitus,5,true,true
+342,673,J06,Acute upper respiratory infection,5,false,false
+343,1289,I10,Essential (primary) hypertension,5,true,true
+344,31,J06,Acute upper respiratory infection,5,false,true
+345,31,S93,Sprain of ankle,3,false,false
+346,1159,J06,Acute upper respiratory infection,4,false,true
+347,1204,E11,Type 2 diabetes mellitus,5,true,true
+348,756,S93,Sprain of ankle,3,false,true
+349,909,E11,Type 2 diabetes mellitus,2,true,true
+350,124,J45,Asthma,4,true,true
+351,108,J06,Acute upper respiratory infection,2,false,true
+352,1016,E78,Disorders of lipoprotein metabolism,1,true,true
+353,1016,Z00,General medical exam,3,false,false
+354,1162,I20,Angina pectoris,5,true,true
+355,1162,S93,Sprain of ankle,2,false,false
+356,493,I20,Angina pectoris,5,true,true
+357,206,I10,Essential (primary) hypertension,1,true,true
+358,1290,J06,Acute upper respiratory infection,2,false,true
+359,1290,J45,Asthma,1,true,false
+360,1428,R07,Chest pain,4,false,true
+361,1396,S93,Sprain of ankle,1,false,true
+362,739,E11,Type 2 diabetes mellitus,1,true,true
+363,739,S93,Sprain of ankle,1,false,false
+364,739,M54,Low back pain,2,false,false
+365,1447,E78,Disorders of lipoprotein metabolism,1,true,true
+366,1447,I10,Essential (primary) hypertension,1,true,false
+367,341,I10,Essential (primary) hypertension,5,true,true
+368,1101,E11,Type 2 diabetes mellitus,3,true,true
+369,568,E11,Type 2 diabetes mellitus,3,true,true
+370,1030,S93,Sprain of ankle,2,false,true
+371,1058,R07,Chest pain,5,false,true
+372,1058,M54,Low back pain,4,false,false
+373,969,J06,Acute upper respiratory infection,1,false,true
+374,1088,M54,Low back pain,3,false,true
+375,1088,I20,Angina pectoris,1,true,false
+376,722,J45,Asthma,5,true,true
+377,722,Z00,General medical exam,3,false,false
+378,554,I10,Essential (primary) hypertension,4,true,true
+379,873,S93,Sprain of ankle,2,false,true
+380,873,Z00,General medical exam,5,false,false
+381,1282,I10,Essential (primary) hypertension,5,true,true
+382,560,J45,Asthma,4,true,true
+383,560,Z00,General medical exam,1,false,false
+384,890,Z00,General medical exam,1,false,true
+385,890,E11,Type 2 diabetes mellitus,4,true,false
+386,890,I20,Angina pectoris,5,true,false
+387,314,I20,Angina pectoris,1,true,true
+388,37,M54,Low back pain,2,false,true
+389,37,Z00,General medical exam,1,false,false
+390,37,J45,Asthma,2,true,false
+391,787,E78,Disorders of lipoprotein metabolism,2,true,true
+392,787,Z00,General medical exam,3,false,false
+393,787,J06,Acute upper respiratory infection,4,false,false
+394,1230,R07,Chest pain,1,false,true
+395,653,M54,Low back pain,2,false,true
+396,752,E11,Type 2 diabetes mellitus,5,true,true
+397,1380,S93,Sprain of ankle,1,false,true
+398,1149,S93,Sprain of ankle,2,false,true
+399,985,E78,Disorders of lipoprotein metabolism,4,true,true
+400,985,J06,Acute upper respiratory infection,4,false,false
+401,641,E78,Disorders of lipoprotein metabolism,4,true,true
+402,552,M54,Low back pain,4,false,true
+403,1100,R07,Chest pain,3,false,true
+404,20,Z00,General medical exam,1,false,true
+405,440,J06,Acute upper respiratory infection,1,false,true
+406,440,E78,Disorders of lipoprotein metabolism,2,true,false
+407,159,I20,Angina pectoris,1,true,true
+408,159,R07,Chest pain,1,false,false
+409,1197,I20,Angina pectoris,1,true,true
+410,45,M54,Low back pain,3,false,true
+411,293,S93,Sprain of ankle,5,false,true
+412,293,J45,Asthma,1,true,false
+413,183,J45,Asthma,5,true,true
+414,183,Z00,General medical exam,2,false,false
+415,352,E11,Type 2 diabetes mellitus,2,true,true
+416,352,I10,Essential (primary) hypertension,1,true,false
+417,188,Z00,General medical exam,2,false,true
+418,188,R07,Chest pain,1,false,false
+419,603,I20,Angina pectoris,5,true,true
+420,646,S93,Sprain of ankle,5,false,true
+421,646,J06,Acute upper respiratory infection,5,false,false
+422,754,J45,Asthma,5,true,true
+423,1364,S93,Sprain of ankle,2,false,true
+424,27,R07,Chest pain,1,false,true
+425,27,M54,Low back pain,5,false,false
+426,1191,E78,Disorders of lipoprotein metabolism,4,true,true
+427,1021,M54,Low back pain,5,false,true
+428,593,I10,Essential (primary) hypertension,5,true,true
+429,593,J45,Asthma,5,true,false
+430,48,S93,Sprain of ankle,1,false,true
+431,48,Z00,General medical exam,4,false,false
+432,220,I10,Essential (primary) hypertension,4,true,true
+433,602,J45,Asthma,4,true,true
+434,602,M54,Low back pain,5,false,false
+435,5,J06,Acute upper respiratory infection,3,false,true
+436,5,I10,Essential (primary) hypertension,1,true,false
+437,1243,J06,Acute upper respiratory infection,1,false,true
+438,1148,J06,Acute upper respiratory infection,2,false,true
+439,1089,E78,Disorders of lipoprotein metabolism,3,true,true
+440,785,E11,Type 2 diabetes mellitus,4,true,true
+441,578,E78,Disorders of lipoprotein metabolism,1,true,true
+442,437,R07,Chest pain,1,false,true
+443,437,J45,Asthma,3,true,false
+444,304,J06,Acute upper respiratory infection,1,false,true
+445,966,J06,Acute upper respiratory infection,1,false,true
+446,1070,J06,Acute upper respiratory infection,4,false,true
+447,1070,E78,Disorders of lipoprotein metabolism,5,true,false
+448,1070,S93,Sprain of ankle,1,false,false
+449,85,R07,Chest pain,3,false,true
+450,412,Z00,General medical exam,5,false,true
+451,313,R07,Chest pain,1,false,true
+452,1081,J06,Acute upper respiratory infection,1,false,true
+453,1081,I10,Essential (primary) hypertension,5,true,false
+454,1081,E78,Disorders of lipoprotein metabolism,2,true,false
+455,817,R07,Chest pain,4,false,true
+456,1123,Z00,General medical exam,2,false,true
+457,1123,I20,Angina pectoris,3,true,false
+458,1123,R07,Chest pain,5,false,false
+459,1425,Z00,General medical exam,5,false,true
+460,1176,E11,Type 2 diabetes mellitus,1,true,true
+461,580,J45,Asthma,5,true,true
+462,508,I10,Essential (primary) hypertension,4,true,true
+463,835,J06,Acute upper respiratory infection,2,false,true
+464,121,S93,Sprain of ankle,4,false,true
+465,121,J45,Asthma,4,true,false
+466,61,J06,Acute upper respiratory infection,1,false,true
+467,190,J45,Asthma,4,true,true
+468,190,I20,Angina pectoris,1,true,false
+469,16,E11,Type 2 diabetes mellitus,5,true,true
+470,16,J45,Asthma,5,true,false
+471,16,R07,Chest pain,4,false,false
+472,993,J06,Acute upper respiratory infection,5,false,true
+473,222,S93,Sprain of ankle,5,false,true
+474,680,J06,Acute upper respiratory infection,2,false,true
+475,1457,Z00,General medical exam,2,false,true
+476,1407,I10,Essential (primary) hypertension,5,true,true
+477,30,R07,Chest pain,1,false,true
+478,456,J06,Acute upper respiratory infection,2,false,true
+479,696,I20,Angina pectoris,1,true,true
+480,161,E78,Disorders of lipoprotein metabolism,4,true,true
+481,1463,Z00,General medical exam,3,false,true
+482,1348,Z00,General medical exam,1,false,true
+483,611,E11,Type 2 diabetes mellitus,2,true,true
+484,1174,R07,Chest pain,2,false,true
+485,1084,E78,Disorders of lipoprotein metabolism,3,true,true
+486,1084,Z00,General medical exam,3,false,false
+487,896,R07,Chest pain,4,false,true
+488,125,S93,Sprain of ankle,2,false,true
+489,672,Z00,General medical exam,3,false,true
+490,891,M54,Low back pain,2,false,true
+491,540,Z00,General medical exam,3,false,true
+492,291,M54,Low back pain,5,false,true
+493,291,Z00,General medical exam,5,false,false
+494,205,E78,Disorders of lipoprotein metabolism,2,true,true
+495,205,S93,Sprain of ankle,3,false,false
+496,674,E78,Disorders of lipoprotein metabolism,2,true,true
+497,997,E78,Disorders of lipoprotein metabolism,4,true,true
+498,643,E78,Disorders of lipoprotein metabolism,4,true,true
+499,278,Z00,General medical exam,2,false,true
+500,358,Z00,General medical exam,2,false,true
+501,51,M54,Low back pain,5,false,true
+502,51,E78,Disorders of lipoprotein metabolism,5,true,false
+503,749,E78,Disorders of lipoprotein metabolism,2,true,true
+504,749,E11,Type 2 diabetes mellitus,5,true,false
+505,767,S93,Sprain of ankle,3,false,true
+506,743,J45,Asthma,5,true,true
+507,490,S93,Sprain of ankle,5,false,true
+508,1207,Z00,General medical exam,3,false,true
+509,709,I20,Angina pectoris,2,true,true
+510,709,Z00,General medical exam,1,false,false
+511,433,Z00,General medical exam,1,false,true
+512,229,R07,Chest pain,1,false,true
+513,229,E11,Type 2 diabetes mellitus,4,true,false
+514,912,J06,Acute upper respiratory infection,1,false,true
+515,264,E78,Disorders of lipoprotein metabolism,5,true,true
+516,903,I10,Essential (primary) hypertension,1,true,true
+517,1305,M54,Low back pain,3,false,true
+518,1305,S93,Sprain of ankle,1,false,false
+519,1240,J45,Asthma,1,true,true
+520,308,E78,Disorders of lipoprotein metabolism,2,true,true
+521,1333,J06,Acute upper respiratory infection,3,false,true
+522,830,M54,Low back pain,4,false,true
+523,800,R07,Chest pain,1,false,true
+524,445,S93,Sprain of ankle,4,false,true
+525,828,I10,Essential (primary) hypertension,5,true,true
+526,828,Z00,General medical exam,3,false,false
+527,936,J06,Acute upper respiratory infection,1,false,true
+528,936,E11,Type 2 diabetes mellitus,1,true,false
+529,936,I20,Angina pectoris,3,true,false
+530,589,S93,Sprain of ankle,5,false,true
+531,573,E11,Type 2 diabetes mellitus,5,true,true
+532,265,R07,Chest pain,1,false,true
+533,1492,J06,Acute upper respiratory infection,4,false,true
+534,863,E78,Disorders of lipoprotein metabolism,2,true,true
+535,1247,R07,Chest pain,5,false,true
+536,919,E78,Disorders of lipoprotein metabolism,4,true,true
+537,783,J06,Acute upper respiratory infection,3,false,true
+538,117,S93,Sprain of ankle,4,false,true
+539,1047,E78,Disorders of lipoprotein metabolism,5,true,true
+540,607,J45,Asthma,5,true,true
+541,480,I20,Angina pectoris,2,true,true
+542,1376,E78,Disorders of lipoprotein metabolism,5,true,true
+543,1478,I20,Angina pectoris,5,true,true
+544,1353,Z00,General medical exam,4,false,true
+545,272,E78,Disorders of lipoprotein metabolism,5,true,true
+546,272,I20,Angina pectoris,2,true,false
+547,272,J06,Acute upper respiratory infection,3,false,false
+548,68,E11,Type 2 diabetes mellitus,3,true,true
+549,68,Z00,General medical exam,1,false,false
+550,68,S93,Sprain of ankle,2,false,false
+551,944,I10,Essential (primary) hypertension,1,true,true
+552,944,Z00,General medical exam,2,false,false
+553,1266,E78,Disorders of lipoprotein metabolism,5,true,true
+554,1266,M54,Low back pain,2,false,false
+555,1303,M54,Low back pain,2,false,true
+556,1354,E11,Type 2 diabetes mellitus,3,true,true
+557,200,E11,Type 2 diabetes mellitus,1,true,true
+558,200,M54,Low back pain,3,false,false
+559,13,I10,Essential (primary) hypertension,5,true,true
+560,311,S93,Sprain of ankle,5,false,true
+561,46,E11,Type 2 diabetes mellitus,3,true,true
+562,46,I20,Angina pectoris,3,true,false
+563,916,R07,Chest pain,4,false,true
+564,916,S93,Sprain of ankle,5,false,false
+565,283,J45,Asthma,2,true,true
+566,889,M54,Low back pain,4,false,true
+567,96,J45,Asthma,3,true,true
+568,202,J06,Acute upper respiratory infection,1,false,true
+569,647,R07,Chest pain,2,false,true
+570,862,I20,Angina pectoris,1,true,true
+571,862,M54,Low back pain,5,false,false
+572,451,J06,Acute upper respiratory infection,5,false,true
+573,339,E11,Type 2 diabetes mellitus,2,true,true
+574,339,J06,Acute upper respiratory infection,1,false,false
+575,1244,Z00,General medical exam,2,false,true
+576,837,I10,Essential (primary) hypertension,5,true,true
+577,837,I20,Angina pectoris,1,true,false
+578,758,I10,Essential (primary) hypertension,1,true,true
+579,675,S93,Sprain of ankle,3,false,true
+580,527,M54,Low back pain,5,false,true
+581,1327,I10,Essential (primary) hypertension,5,true,true
+582,1155,J45,Asthma,4,true,true
+583,1476,E11,Type 2 diabetes mellitus,4,true,true
+584,127,J06,Acute upper respiratory infection,3,false,true
+585,802,E78,Disorders of lipoprotein metabolism,3,true,true
+586,633,E78,Disorders of lipoprotein metabolism,3,true,true
+587,633,R07,Chest pain,4,false,false
+588,964,J06,Acute upper respiratory infection,5,false,true
+589,335,E78,Disorders of lipoprotein metabolism,5,true,true
+590,335,J06,Acute upper respiratory infection,1,false,false
+591,698,J45,Asthma,4,true,true
+592,343,R07,Chest pain,1,false,true
+593,343,M54,Low back pain,4,false,false
+594,460,J06,Acute upper respiratory infection,4,false,true
+595,1283,J45,Asthma,4,true,true
+596,1283,J06,Acute upper respiratory infection,2,false,false
+597,1283,E11,Type 2 diabetes mellitus,2,true,false
+598,850,M54,Low back pain,5,false,true
+599,1025,J06,Acute upper respiratory infection,1,false,true
+600,26,J06,Acute upper respiratory infection,2,false,true
+601,1209,Z00,General medical exam,5,false,true
+602,929,S93,Sprain of ankle,2,false,true
+603,1095,S93,Sprain of ankle,3,false,true
+604,1095,E78,Disorders of lipoprotein metabolism,2,true,false
+605,1095,E11,Type 2 diabetes mellitus,5,true,false
+606,1239,M54,Low back pain,2,false,true
+607,917,E78,Disorders of lipoprotein metabolism,2,true,true
+608,1321,R07,Chest pain,3,false,true
+609,1321,M54,Low back pain,5,false,false
+610,199,I20,Angina pectoris,1,true,true
+611,199,S93,Sprain of ankle,4,false,false
+612,361,J45,Asthma,2,true,true
+613,361,Z00,General medical exam,2,false,false
+614,808,I20,Angina pectoris,1,true,true
+615,808,M54,Low back pain,5,false,false
+616,489,I20,Angina pectoris,5,true,true
+617,565,J45,Asthma,2,true,true
+618,565,E11,Type 2 diabetes mellitus,4,true,false
+619,364,Z00,General medical exam,4,false,true
+620,1172,Z00,General medical exam,2,false,true
+621,613,J06,Acute upper respiratory infection,1,false,true
+622,860,Z00,General medical exam,4,false,true
+623,1279,J45,Asthma,2,true,true
+624,1279,E11,Type 2 diabetes mellitus,4,true,false
+625,639,E78,Disorders of lipoprotein metabolism,5,true,true
+626,639,J06,Acute upper respiratory infection,5,false,false
+627,55,R07,Chest pain,2,false,true
+628,55,M54,Low back pain,2,false,false
+629,1434,E11,Type 2 diabetes mellitus,2,true,true
+630,747,S93,Sprain of ankle,5,false,true
+631,747,I10,Essential (primary) hypertension,2,true,false
+632,1436,I10,Essential (primary) hypertension,3,true,true
+633,1229,J45,Asthma,5,true,true
+634,1229,Z00,General medical exam,5,false,false
+635,1202,Z00,General medical exam,4,false,true
+636,1462,M54,Low back pain,3,false,true
+637,976,E78,Disorders of lipoprotein metabolism,2,true,true
+638,1343,R07,Chest pain,4,false,true
+639,477,I10,Essential (primary) hypertension,1,true,true
+640,477,M54,Low back pain,3,false,false
+641,409,M54,Low back pain,5,false,true
+642,409,S93,Sprain of ankle,5,false,false
+643,409,E11,Type 2 diabetes mellitus,3,true,false
+644,450,E11,Type 2 diabetes mellitus,3,true,true
+645,233,J06,Acute upper respiratory infection,5,false,true
+646,233,M54,Low back pain,1,false,false
+647,777,J06,Acute upper respiratory infection,5,false,true
+648,251,Z00,General medical exam,3,false,true
+649,406,E11,Type 2 diabetes mellitus,3,true,true
+650,310,I20,Angina pectoris,5,true,true
+651,998,Z00,General medical exam,2,false,true
+652,1056,Z00,General medical exam,4,false,true
+653,1056,S93,Sprain of ankle,1,false,false
+654,151,Z00,General medical exam,4,false,true
+655,654,E11,Type 2 diabetes mellitus,2,true,true
+656,907,J06,Acute upper respiratory infection,2,false,true
+657,1388,J06,Acute upper respiratory infection,1,false,true
+658,17,J45,Asthma,4,true,true
+659,17,S93,Sprain of ankle,2,false,false
+660,1195,Z00,General medical exam,1,false,true
+661,1430,S93,Sprain of ankle,4,false,true
+662,838,J06,Acute upper respiratory infection,1,false,true
+663,1188,I10,Essential (primary) hypertension,4,true,true
+664,307,E78,Disorders of lipoprotein metabolism,5,true,true
+665,385,M54,Low back pain,5,false,true
+666,385,Z00,General medical exam,2,false,false
+667,423,Z00,General medical exam,2,false,true
+668,1022,E78,Disorders of lipoprotein metabolism,2,true,true
+669,119,J06,Acute upper respiratory infection,4,false,true
+670,306,I20,Angina pectoris,5,true,true
+671,857,I20,Angina pectoris,2,true,true
+672,840,I20,Angina pectoris,1,true,true
+673,76,S93,Sprain of ankle,2,false,true
+674,76,R07,Chest pain,3,false,false
+675,798,Z00,General medical exam,2,false,true
+676,798,E78,Disorders of lipoprotein metabolism,2,true,false
+677,871,S93,Sprain of ankle,2,false,true
+678,1077,Z00,General medical exam,2,false,true
+679,1419,E78,Disorders of lipoprotein metabolism,4,true,true
+680,1419,Z00,General medical exam,1,false,false
+681,875,I10,Essential (primary) hypertension,5,true,true
+682,875,M54,Low back pain,5,false,false
+683,1131,Z00,General medical exam,4,false,true
+684,1074,E11,Type 2 diabetes mellitus,4,true,true
+685,1074,M54,Low back pain,1,false,false
+686,1094,M54,Low back pain,4,false,true
+687,533,R07,Chest pain,5,false,true
+688,533,E78,Disorders of lipoprotein metabolism,3,true,false
+689,478,J06,Acute upper respiratory infection,2,false,true
+690,782,I20,Angina pectoris,2,true,true
+691,782,E11,Type 2 diabetes mellitus,1,true,false
+692,883,J45,Asthma,1,true,true
+693,1020,E78,Disorders of lipoprotein metabolism,5,true,true
+694,405,M54,Low back pain,5,false,true
+695,694,I10,Essential (primary) hypertension,2,true,true
+696,1318,I10,Essential (primary) hypertension,4,true,true
+697,542,E11,Type 2 diabetes mellitus,4,true,true
+698,542,S93,Sprain of ankle,5,false,false
+699,295,M54,Low back pain,2,false,true
+700,1,I20,Angina pectoris,5,true,true
+701,1137,E11,Type 2 diabetes mellitus,3,true,true
+702,1103,J06,Acute upper respiratory infection,1,false,true
+703,748,I20,Angina pectoris,1,true,true
+704,44,E11,Type 2 diabetes mellitus,1,true,true
+705,1355,S93,Sprain of ankle,4,false,true
+706,656,J45,Asthma,3,true,true
+707,166,I20,Angina pectoris,5,true,true
+708,940,J45,Asthma,5,true,true
+709,113,E78,Disorders of lipoprotein metabolism,3,true,true
+710,180,J06,Acute upper respiratory infection,2,false,true
+711,1023,E11,Type 2 diabetes mellitus,2,true,true
+712,1421,I20,Angina pectoris,4,true,true
+713,1421,J45,Asthma,1,true,false
+714,775,R07,Chest pain,1,false,true
+715,588,R07,Chest pain,1,false,true
+716,588,E11,Type 2 diabetes mellitus,2,true,false
+717,624,S93,Sprain of ankle,5,false,true
+718,920,J45,Asthma,4,true,true
+719,1102,E11,Type 2 diabetes mellitus,4,true,true
+720,160,R07,Chest pain,1,false,true
+721,839,R07,Chest pain,1,false,true
+722,1465,E78,Disorders of lipoprotein metabolism,1,true,true
+723,1465,J45,Asthma,2,true,false
+724,139,E11,Type 2 diabetes mellitus,3,true,true
+725,404,J45,Asthma,2,true,true
+726,404,E11,Type 2 diabetes mellitus,5,true,false
+727,1406,J45,Asthma,1,true,true
+728,513,J45,Asthma,2,true,true
+729,888,I10,Essential (primary) hypertension,3,true,true
+730,526,R07,Chest pain,3,false,true
+731,1273,M54,Low back pain,4,false,true
+732,942,M54,Low back pain,1,false,true
+733,1252,S93,Sprain of ankle,2,false,true
+734,1391,R07,Chest pain,3,false,true
+735,252,S93,Sprain of ankle,5,false,true
+736,192,I10,Essential (primary) hypertension,2,true,true
+737,744,I10,Essential (primary) hypertension,3,true,true
+738,157,M54,Low back pain,5,false,true
+739,745,J45,Asthma,3,true,true
+740,378,S93,Sprain of ankle,2,false,true
+741,378,Z00,General medical exam,1,false,false
+742,474,E11,Type 2 diabetes mellitus,5,true,true
+743,1254,J06,Acute upper respiratory infection,4,false,true
+744,547,I10,Essential (primary) hypertension,3,true,true
+745,184,S93,Sprain of ankle,1,false,true
+746,811,E78,Disorders of lipoprotein metabolism,5,true,true
+747,104,E11,Type 2 diabetes mellitus,1,true,true
+748,1042,Z00,General medical exam,4,false,true
+749,79,E11,Type 2 diabetes mellitus,3,true,true
+750,1206,I20,Angina pectoris,5,true,true
+751,618,R07,Chest pain,1,false,true
+752,799,Z00,General medical exam,5,false,true
+753,799,I20,Angina pectoris,1,true,false
+754,242,E11,Type 2 diabetes mellitus,3,true,true
+755,172,I10,Essential (primary) hypertension,5,true,true
+756,172,I20,Angina pectoris,5,true,false
+757,482,Z00,General medical exam,3,false,true
+758,986,Z00,General medical exam,4,false,true
+759,1360,S93,Sprain of ankle,4,false,true
+760,1360,R07,Chest pain,2,false,false
+761,931,M54,Low back pain,4,false,true
+762,671,E11,Type 2 diabetes mellitus,4,true,true
+763,1460,R07,Chest pain,3,false,true
+764,54,S93,Sprain of ankle,1,false,true
+765,636,J45,Asthma,3,true,true
+766,789,J45,Asthma,2,true,true
+767,789,Z00,General medical exam,2,false,false
+768,789,I20,Angina pectoris,2,true,false
+769,534,S93,Sprain of ankle,2,false,true
+770,534,J06,Acute upper respiratory infection,5,false,false
+771,320,Z00,General medical exam,3,false,true
+772,420,E11,Type 2 diabetes mellitus,5,true,true
+773,793,I10,Essential (primary) hypertension,1,true,true
+774,191,I20,Angina pectoris,4,true,true
+775,191,J06,Acute upper respiratory infection,2,false,false
+776,928,J45,Asthma,1,true,true
+777,1183,R07,Chest pain,2,false,true
+778,301,S93,Sprain of ankle,1,false,true
+779,153,I10,Essential (primary) hypertension,1,true,true
+780,153,I20,Angina pectoris,5,true,false
+781,814,E11,Type 2 diabetes mellitus,3,true,true
+782,814,M54,Low back pain,5,false,false
+783,1099,Z00,General medical exam,5,false,true
+784,257,Z00,General medical exam,2,false,true
+785,257,J45,Asthma,1,true,false
+786,947,J45,Asthma,1,true,true
+787,713,R07,Chest pain,5,false,true
+788,713,Z00,General medical exam,3,false,false
+789,95,R07,Chest pain,1,false,true
+790,95,I10,Essential (primary) hypertension,5,true,false
+791,725,I20,Angina pectoris,5,true,true
+792,725,Z00,General medical exam,2,false,false
+793,1401,E11,Type 2 diabetes mellitus,4,true,true
+794,994,E78,Disorders of lipoprotein metabolism,5,true,true
+795,994,R07,Chest pain,2,false,false
+796,374,J45,Asthma,5,true,true
+797,1439,I10,Essential (primary) hypertension,5,true,true
+798,38,I10,Essential (primary) hypertension,3,true,true
+799,1352,S93,Sprain of ankle,4,false,true
+800,544,E11,Type 2 diabetes mellitus,2,true,true
+801,614,S93,Sprain of ankle,3,false,true
+802,614,E11,Type 2 diabetes mellitus,5,true,false
+803,1442,E11,Type 2 diabetes mellitus,2,true,true
+804,600,J45,Asthma,5,true,true
+805,1246,J06,Acute upper respiratory infection,5,false,true
+806,854,R07,Chest pain,5,false,true
+807,162,S93,Sprain of ankle,5,false,true
+808,1069,J45,Asthma,3,true,true
+809,1069,I10,Essential (primary) hypertension,1,true,false
+810,376,M54,Low back pain,1,false,true
+811,276,E11,Type 2 diabetes mellitus,5,true,true
+812,235,E78,Disorders of lipoprotein metabolism,4,true,true
+813,1255,R07,Chest pain,2,false,true
+814,262,I20,Angina pectoris,5,true,true
+815,877,E78,Disorders of lipoprotein metabolism,4,true,true
+816,92,J45,Asthma,5,true,true
+817,435,S93,Sprain of ankle,3,false,true
+818,435,J06,Acute upper respiratory infection,1,false,false
+819,742,S93,Sprain of ankle,5,false,true
+820,742,I20,Angina pectoris,4,true,false
+821,1292,M54,Low back pain,3,false,true
+822,21,S93,Sprain of ankle,3,false,true
+823,21,I10,Essential (primary) hypertension,4,true,false
+824,369,J06,Acute upper respiratory infection,1,false,true
+825,1146,J06,Acute upper respiratory infection,5,false,true
+826,586,S93,Sprain of ankle,2,false,true
+827,399,E78,Disorders of lipoprotein metabolism,5,true,true
+828,1168,S93,Sprain of ankle,5,false,true
+829,1168,I20,Angina pectoris,5,true,false
+830,731,R07,Chest pain,5,false,true
+831,464,M54,Low back pain,5,false,true
+832,464,I20,Angina pectoris,5,true,false
+833,464,S93,Sprain of ankle,2,false,false
+834,661,S93,Sprain of ankle,2,false,true
+835,250,S93,Sprain of ankle,5,false,true
+836,250,J45,Asthma,4,true,false
+837,250,J06,Acute upper respiratory infection,5,false,false
+838,1164,S93,Sprain of ankle,1,false,true
+839,1481,E11,Type 2 diabetes mellitus,1,true,true
+840,904,M54,Low back pain,1,false,true
+841,389,M54,Low back pain,3,false,true
+842,961,Z00,General medical exam,2,false,true
+843,1138,M54,Low back pain,2,false,true
+844,1138,S93,Sprain of ankle,2,false,false
+845,1138,E11,Type 2 diabetes mellitus,4,true,false
+846,1157,I10,Essential (primary) hypertension,2,true,true
+847,1157,E78,Disorders of lipoprotein metabolism,2,true,false
+848,1286,I20,Angina pectoris,3,true,true
+849,322,E11,Type 2 diabetes mellitus,4,true,true
+850,224,I10,Essential (primary) hypertension,2,true,true
+851,1393,I20,Angina pectoris,3,true,true
+852,414,I20,Angina pectoris,1,true,true
+853,807,S93,Sprain of ankle,3,false,true
+854,173,M54,Low back pain,3,false,true
+855,1026,Z00,General medical exam,4,false,true
+856,1036,E11,Type 2 diabetes mellitus,4,true,true
+857,716,J45,Asthma,5,true,true
+858,716,E11,Type 2 diabetes mellitus,2,true,false
+859,1171,Z00,General medical exam,5,false,true
+860,1171,R07,Chest pain,5,false,false
+861,721,R07,Chest pain,5,false,true
+862,1033,I10,Essential (primary) hypertension,5,true,true
+863,1033,S93,Sprain of ankle,2,false,false
+864,1033,J45,Asthma,1,true,false
+865,1092,J45,Asthma,3,true,true
+866,453,E11,Type 2 diabetes mellitus,2,true,true
+867,1399,Z00,General medical exam,4,false,true
+868,1399,J06,Acute upper respiratory infection,4,false,false
+869,631,R07,Chest pain,5,false,true
+870,631,S93,Sprain of ankle,5,false,false
+871,512,M54,Low back pain,5,false,true
+872,1275,Z00,General medical exam,5,false,true
+873,330,R07,Chest pain,4,false,true
+874,351,E11,Type 2 diabetes mellitus,3,true,true
+875,537,I20,Angina pectoris,3,true,true
+876,1122,I10,Essential (primary) hypertension,1,true,true
+877,1122,E11,Type 2 diabetes mellitus,5,true,false
+878,1041,Z00,General medical exam,2,false,true
+879,690,J45,Asthma,3,true,true
+880,211,S93,Sprain of ankle,1,false,true
+881,279,E11,Type 2 diabetes mellitus,4,true,true
+882,784,I10,Essential (primary) hypertension,2,true,true
+883,937,R07,Chest pain,4,false,true
+884,937,Z00,General medical exam,2,false,false
+885,1055,M54,Low back pain,4,false,true
+886,769,J06,Acute upper respiratory infection,3,false,true
+887,769,E11,Type 2 diabetes mellitus,3,true,false
+888,769,I20,Angina pectoris,5,true,false
+889,394,J45,Asthma,1,true,true
+890,1262,Z00,General medical exam,5,false,true
+891,1106,J06,Acute upper respiratory infection,3,false,true
+892,454,Z00,General medical exam,3,false,true
+893,455,I20,Angina pectoris,4,true,true
+894,730,I20,Angina pectoris,4,true,true
+895,730,R07,Chest pain,4,false,false
+896,730,S93,Sprain of ankle,4,false,false
+897,990,S93,Sprain of ankle,3,false,true
+898,103,I20,Angina pectoris,3,true,true
+899,1177,E78,Disorders of lipoprotein metabolism,4,true,true
+900,219,E78,Disorders of lipoprotein metabolism,1,true,true
+901,219,R07,Chest pain,5,false,false
+902,396,I20,Angina pectoris,3,true,true
+903,870,M54,Low back pain,4,false,true
+904,870,R07,Chest pain,2,false,false
+905,870,I10,Essential (primary) hypertension,2,true,false
+906,594,E78,Disorders of lipoprotein metabolism,4,true,true
+907,594,I20,Angina pectoris,4,true,false
+908,316,J06,Acute upper respiratory infection,3,false,true
+909,316,S93,Sprain of ankle,3,false,false
+910,245,S93,Sprain of ankle,3,false,true
+911,1470,E78,Disorders of lipoprotein metabolism,2,true,true
+912,110,I10,Essential (primary) hypertension,2,true,true
+913,110,S93,Sprain of ankle,2,false,false
+914,943,J06,Acute upper respiratory infection,3,false,true
+915,1298,J45,Asthma,4,true,true
+916,1186,J45,Asthma,4,true,true
+917,1186,Z00,General medical exam,2,false,false
+918,1186,I20,Angina pectoris,3,true,false
+919,471,S93,Sprain of ankle,1,false,true
+920,1193,J06,Acute upper respiratory infection,3,false,true
+921,227,E11,Type 2 diabetes mellitus,3,true,true
+922,227,Z00,General medical exam,5,false,false
+923,1307,I20,Angina pectoris,5,true,true
+924,1307,R07,Chest pain,4,false,false
+925,98,I10,Essential (primary) hypertension,1,true,true
+926,98,R07,Chest pain,4,false,false
+927,98,Z00,General medical exam,5,false,false
+928,829,S93,Sprain of ankle,4,false,true
+929,277,R07,Chest pain,2,false,true
+930,277,J06,Acute upper respiratory infection,1,false,false
+931,759,Z00,General medical exam,3,false,true
+932,957,I10,Essential (primary) hypertension,3,true,true
+933,94,S93,Sprain of ankle,3,false,true
+934,165,S93,Sprain of ankle,2,false,true
+935,165,E11,Type 2 diabetes mellitus,1,true,false
+936,1090,I10,Essential (primary) hypertension,5,true,true
+937,1090,M54,Low back pain,3,false,false
+938,209,J45,Asthma,3,true,true
+939,1416,E78,Disorders of lipoprotein metabolism,5,true,true
+940,1491,R07,Chest pain,4,false,true
+941,1491,I10,Essential (primary) hypertension,5,true,false
+942,176,J06,Acute upper respiratory infection,3,false,true
+943,960,R07,Chest pain,2,false,true
+944,960,J06,Acute upper respiratory infection,1,false,false
+945,960,I20,Angina pectoris,5,true,false
+946,1435,M54,Low back pain,5,false,true
+947,567,I20,Angina pectoris,3,true,true
+948,24,I20,Angina pectoris,1,true,true
+949,24,I10,Essential (primary) hypertension,4,true,false
+950,243,E78,Disorders of lipoprotein metabolism,3,true,true
+951,861,E78,Disorders of lipoprotein metabolism,2,true,true
+952,363,E11,Type 2 diabetes mellitus,2,true,true
+953,363,Z00,General medical exam,2,false,false
+954,951,J45,Asthma,3,true,true
+955,274,Z00,General medical exam,5,false,true
+956,274,J45,Asthma,1,true,false
+957,585,S93,Sprain of ankle,2,false,true
+958,619,I20,Angina pectoris,2,true,true
+959,634,I10,Essential (primary) hypertension,2,true,true
+960,226,R07,Chest pain,4,false,true
+961,226,Z00,General medical exam,2,false,false
+962,247,J45,Asthma,1,true,true
+963,247,E78,Disorders of lipoprotein metabolism,5,true,false
+964,292,E11,Type 2 diabetes mellitus,5,true,true
+965,1218,M54,Low back pain,3,false,true
+966,1218,I10,Essential (primary) hypertension,3,true,false
+967,640,M54,Low back pain,4,false,true
+968,640,I10,Essential (primary) hypertension,5,true,false
+969,115,M54,Low back pain,3,false,true
+970,115,E78,Disorders of lipoprotein metabolism,5,true,false
+971,115,J06,Acute upper respiratory infection,2,false,false
+972,581,M54,Low back pain,3,false,true
+973,677,E11,Type 2 diabetes mellitus,5,true,true
+974,913,S93,Sprain of ankle,4,false,true
+975,41,I20,Angina pectoris,5,true,true
+976,210,S93,Sprain of ankle,2,false,true
+977,210,E78,Disorders of lipoprotein metabolism,3,true,false
+978,1472,E78,Disorders of lipoprotein metabolism,3,true,true
+979,1449,I10,Essential (primary) hypertension,5,true,true
+980,1051,R07,Chest pain,3,false,true
+981,99,J45,Asthma,5,true,true
+982,1040,J45,Asthma,5,true,true
+983,131,E78,Disorders of lipoprotein metabolism,2,true,true
+984,275,E11,Type 2 diabetes mellitus,2,true,true
+985,549,R07,Chest pain,5,false,true
+986,562,R07,Chest pain,4,false,true
+987,1004,Z00,General medical exam,5,false,true
+988,1004,S93,Sprain of ankle,5,false,false
+989,72,J06,Acute upper respiratory infection,5,false,true
+990,868,E78,Disorders of lipoprotein metabolism,4,true,true
+991,1215,J06,Acute upper respiratory infection,4,false,true
+992,1302,J45,Asthma,2,true,true
+993,821,M54,Low back pain,1,false,true
+994,1420,Z00,General medical exam,4,false,true
+995,1420,R07,Chest pain,3,false,false
+996,126,J06,Acute upper respiratory infection,2,false,true
+997,186,M54,Low back pain,2,false,true
+998,186,J45,Asthma,5,true,false
+999,1126,Z00,General medical exam,1,false,true
+1000,321,E11,Type 2 diabetes mellitus,5,true,true
+1001,397,S93,Sprain of ankle,2,false,true
+1002,448,Z00,General medical exam,2,false,true
+1003,448,M54,Low back pain,5,false,false
+1004,111,I10,Essential (primary) hypertension,2,true,true
+1005,111,R07,Chest pain,2,false,false
+1006,502,I10,Essential (primary) hypertension,1,true,true
+1007,1010,M54,Low back pain,2,false,true
+1008,644,I10,Essential (primary) hypertension,5,true,true
+1009,644,E11,Type 2 diabetes mellitus,4,true,false
+1010,1256,S93,Sprain of ankle,1,false,true
+1011,53,I10,Essential (primary) hypertension,5,true,true
+1012,1170,Z00,General medical exam,4,false,true
+1013,1170,R07,Chest pain,4,false,false
+1014,431,R07,Chest pain,1,false,true
+1015,582,M54,Low back pain,4,false,true
+1016,582,E78,Disorders of lipoprotein metabolism,1,true,false
+1017,284,M54,Low back pain,5,false,true
+1018,1277,E78,Disorders of lipoprotein metabolism,2,true,true
+1019,598,E11,Type 2 diabetes mellitus,5,true,true
+1020,564,I10,Essential (primary) hypertension,4,true,true
+1021,1361,R07,Chest pain,2,false,true
+1022,1437,I20,Angina pectoris,4,true,true
+1023,466,Z00,General medical exam,1,false,true
+1024,466,E78,Disorders of lipoprotein metabolism,1,true,false
+1025,1363,I10,Essential (primary) hypertension,4,true,true
+1026,1152,S93,Sprain of ankle,1,false,true
+1027,1152,J06,Acute upper respiratory infection,3,false,false
+1028,7,I20,Angina pectoris,5,true,true
+1029,7,E78,Disorders of lipoprotein metabolism,4,true,false
+1030,1236,E11,Type 2 diabetes mellitus,3,true,true
+1031,255,I10,Essential (primary) hypertension,4,true,true
+1032,518,S93,Sprain of ankle,4,false,true
+1033,1359,E11,Type 2 diabetes mellitus,1,true,true
+1034,1390,S93,Sprain of ankle,3,false,true
+1035,1390,E78,Disorders of lipoprotein metabolism,1,true,false
+1036,1093,M54,Low back pain,1,false,true
+1037,1093,I20,Angina pectoris,4,true,false
+1038,555,E11,Type 2 diabetes mellitus,4,true,true
+1039,992,Z00,General medical exam,3,false,true
+1040,803,J45,Asthma,5,true,true
+1041,803,I10,Essential (primary) hypertension,5,true,false
+1042,1329,R07,Chest pain,2,false,true
+1043,1018,R07,Chest pain,2,false,true
+1044,1233,J06,Acute upper respiratory infection,4,false,true
+1045,1083,Z00,General medical exam,5,false,true
+1046,1402,J06,Acute upper respiratory infection,4,false,true
+1047,1411,I10,Essential (primary) hypertension,5,true,true
+1048,597,S93,Sprain of ankle,5,false,true
+1049,1258,Z00,General medical exam,1,false,true
+1050,356,J45,Asthma,5,true,true
+1051,948,I10,Essential (primary) hypertension,3,true,true
+1052,419,S93,Sprain of ankle,3,false,true
+1053,419,J06,Acute upper respiratory infection,4,false,false
+1054,1130,Z00,General medical exam,4,false,true
+1055,1130,J45,Asthma,1,true,false
+1056,605,M54,Low back pain,2,false,true
+1057,1223,E11,Type 2 diabetes mellitus,2,true,true
+1058,1365,E78,Disorders of lipoprotein metabolism,4,true,true
+1059,869,R07,Chest pain,2,false,true
+1060,869,Z00,General medical exam,4,false,false
+1061,571,E11,Type 2 diabetes mellitus,5,true,true
+1062,843,Z00,General medical exam,2,false,true
+1063,843,E78,Disorders of lipoprotein metabolism,1,true,false
+1064,687,E78,Disorders of lipoprotein metabolism,5,true,true
+1065,687,Z00,General medical exam,3,false,false
+1066,1358,E11,Type 2 diabetes mellitus,4,true,true
+1067,1358,J45,Asthma,3,true,false
+1068,1358,R07,Chest pain,1,false,false
+1069,491,J06,Acute upper respiratory infection,4,false,true
+1070,664,Z00,General medical exam,2,false,true
+1071,642,E11,Type 2 diabetes mellitus,5,true,true
+1072,642,R07,Chest pain,2,false,false
+1073,1135,Z00,General medical exam,5,false,true
+1074,592,J06,Acute upper respiratory infection,4,false,true
+1075,556,J06,Acute upper respiratory infection,2,false,true
+1076,550,J45,Asthma,3,true,true
+1077,516,E11,Type 2 diabetes mellitus,4,true,true
+1078,129,I20,Angina pectoris,3,true,true
+1079,1278,J06,Acute upper respiratory infection,1,false,true
+1080,702,E78,Disorders of lipoprotein metabolism,3,true,true
+1081,702,I20,Angina pectoris,4,true,false
+1082,187,I10,Essential (primary) hypertension,4,true,true
+1083,187,E78,Disorders of lipoprotein metabolism,5,true,false
+1084,1285,Z00,General medical exam,2,false,true
+1085,1194,E78,Disorders of lipoprotein metabolism,4,true,true
+1086,791,Z00,General medical exam,1,false,true
+1087,791,I10,Essential (primary) hypertension,1,true,false
+1088,1048,M54,Low back pain,3,false,true
+1089,963,I10,Essential (primary) hypertension,4,true,true
+1090,632,J06,Acute upper respiratory infection,3,false,true
+1091,670,J45,Asthma,5,true,true
+1092,670,J06,Acute upper respiratory infection,2,false,false
+1093,1408,Z00,General medical exam,3,false,true
+1094,1408,E78,Disorders of lipoprotein metabolism,1,true,false
+1095,1484,J45,Asthma,5,true,true
+1096,806,R07,Chest pain,2,false,true
+1097,569,I20,Angina pectoris,4,true,true
+1098,757,J06,Acute upper respiratory infection,4,false,true
+1099,1404,R07,Chest pain,3,false,true
+1100,1446,E11,Type 2 diabetes mellitus,1,true,true
+1101,174,R07,Chest pain,1,false,true
+1102,174,I10,Essential (primary) hypertension,1,true,false
+1103,855,I10,Essential (primary) hypertension,5,true,true
+1104,1313,J45,Asthma,1,true,true
+1105,887,E11,Type 2 diabetes mellitus,4,true,true
+1106,887,E78,Disorders of lipoprotein metabolism,1,true,false
+1107,887,J06,Acute upper respiratory infection,1,false,false
+1108,590,M54,Low back pain,1,false,true
+1109,590,J45,Asthma,5,true,false
+1110,1287,I10,Essential (primary) hypertension,1,true,true
+1111,323,S93,Sprain of ankle,5,false,true
+1112,1127,I10,Essential (primary) hypertension,1,true,true
+1113,1044,I20,Angina pectoris,5,true,true
+1114,1044,E11,Type 2 diabetes mellitus,3,true,false
+1115,1044,Z00,General medical exam,3,false,false
+1116,461,J06,Acute upper respiratory infection,5,false,true
+1117,922,S93,Sprain of ankle,5,false,true
+1118,1464,M54,Low back pain,4,false,true
+1119,766,Z00,General medical exam,3,false,true
+1120,395,J45,Asthma,1,true,true
+1121,57,E11,Type 2 diabetes mellitus,5,true,true
+1122,1379,R07,Chest pain,4,false,true
+1123,1379,J06,Acute upper respiratory infection,2,false,false
+1124,1414,R07,Chest pain,2,false,true
+1125,1414,E11,Type 2 diabetes mellitus,1,true,false
+1126,1166,E78,Disorders of lipoprotein metabolism,1,true,true
+1127,833,R07,Chest pain,5,false,true
+1128,538,J06,Acute upper respiratory infection,1,false,true
+1129,462,I20,Angina pectoris,2,true,true
+1130,741,E78,Disorders of lipoprotein metabolism,5,true,true
+1131,741,J45,Asthma,2,true,false
+1132,741,I20,Angina pectoris,3,true,false
+1133,1387,J06,Acute upper respiratory infection,5,false,true
+1134,1387,S93,Sprain of ankle,1,false,false
+1135,1052,I20,Angina pectoris,5,true,true
+1136,1181,S93,Sprain of ankle,4,false,true
+1137,140,R07,Chest pain,2,false,true
+1138,1410,I20,Angina pectoris,5,true,true
+1139,1410,Z00,General medical exam,3,false,false
+1140,1410,M54,Low back pain,2,false,false
+1141,300,M54,Low back pain,4,false,true
+1142,146,I20,Angina pectoris,2,true,true
+1143,146,S93,Sprain of ankle,5,false,false
+1144,1133,E78,Disorders of lipoprotein metabolism,1,true,true
+1145,1263,J45,Asthma,3,true,true
+1146,354,S93,Sprain of ankle,4,false,true
+1147,354,E78,Disorders of lipoprotein metabolism,5,true,false
+1148,439,E11,Type 2 diabetes mellitus,3,true,true
+1149,981,J06,Acute upper respiratory infection,1,false,true
+1150,981,M54,Low back pain,5,false,false
+1151,981,Z00,General medical exam,1,false,false
+1152,387,E78,Disorders of lipoprotein metabolism,3,true,true
+1153,438,J45,Asthma,3,true,true
+1154,984,Z00,General medical exam,2,false,true
+1155,984,E11,Type 2 diabetes mellitus,1,true,false
+1156,1315,E11,Type 2 diabetes mellitus,1,true,true
+1157,1315,J45,Asthma,5,true,false
+1158,1315,S93,Sprain of ankle,1,false,false
+1159,19,I20,Angina pectoris,4,true,true
+1160,1087,I10,Essential (primary) hypertension,2,true,true
+1161,545,I10,Essential (primary) hypertension,4,true,true
+1162,1075,E78,Disorders of lipoprotein metabolism,3,true,true
+1163,1075,M54,Low back pain,3,false,false
+1164,25,E11,Type 2 diabetes mellitus,2,true,true
+1165,1045,E11,Type 2 diabetes mellitus,4,true,true
+1166,1045,J06,Acute upper respiratory infection,3,false,false
+1167,1045,R07,Chest pain,5,false,false
+1168,23,I10,Essential (primary) hypertension,1,true,true
+1169,801,S93,Sprain of ankle,1,false,true
+1170,273,E11,Type 2 diabetes mellitus,3,true,true
+1171,616,J06,Acute upper respiratory infection,3,false,true
+1172,302,Z00,General medical exam,5,false,true
+1173,302,I20,Angina pectoris,3,true,false
+1174,302,J45,Asthma,1,true,false
+1175,1251,I10,Essential (primary) hypertension,4,true,true
+1176,1147,J45,Asthma,2,true,true
+1177,1226,J45,Asthma,1,true,true
+1178,1226,R07,Chest pain,3,false,false
+1179,380,Z00,General medical exam,1,false,true
+1180,380,E78,Disorders of lipoprotein metabolism,2,true,false
+1181,979,E11,Type 2 diabetes mellitus,1,true,true
+1182,1259,S93,Sprain of ankle,3,false,true
+1183,1205,Z00,General medical exam,1,false,true
+1184,1205,M54,Low back pain,2,false,false
+1185,1205,I20,Angina pectoris,5,true,false
+1186,914,I20,Angina pectoris,3,true,true
+1187,403,I10,Essential (primary) hypertension,2,true,true
+1188,383,R07,Chest pain,5,false,true
+1189,1169,I20,Angina pectoris,1,true,true
+1190,177,I20,Angina pectoris,5,true,true
+1191,332,M54,Low back pain,5,false,true
+1192,332,E78,Disorders of lipoprotein metabolism,5,true,false
+1193,1486,R07,Chest pain,3,false,true
+1194,1486,E78,Disorders of lipoprotein metabolism,2,true,false
+1195,499,Z00,General medical exam,2,false,true
+1196,499,E78,Disorders of lipoprotein metabolism,1,true,false
+1197,822,E11,Type 2 diabetes mellitus,1,true,true
+1198,1297,J45,Asthma,5,true,true
+1199,1336,I10,Essential (primary) hypertension,4,true,true
+1200,1336,Z00,General medical exam,5,false,false
+1201,179,R07,Chest pain,1,false,true
+1202,1500,S93,Sprain of ankle,4,false,true
+1203,1341,I10,Essential (primary) hypertension,2,true,true
+1204,1337,R07,Chest pain,2,false,true
+1205,1337,I20,Angina pectoris,2,true,false
+1206,1337,J06,Acute upper respiratory infection,5,false,false
+1207,572,I20,Angina pectoris,2,true,true
+1208,572,E78,Disorders of lipoprotein metabolism,1,true,false
+1209,971,J45,Asthma,4,true,true
+1210,858,J06,Acute upper respiratory infection,3,false,true
+1211,1371,M54,Low back pain,2,false,true
+1212,1295,I10,Essential (primary) hypertension,1,true,true
+1213,755,S93,Sprain of ankle,3,false,true
+1214,1076,S93,Sprain of ankle,2,false,true
+1215,43,J45,Asthma,5,true,true
+1216,881,Z00,General medical exam,1,false,true
+1217,751,Z00,General medical exam,2,false,true
+1218,1017,M54,Low back pain,3,false,true
+1219,898,E11,Type 2 diabetes mellitus,1,true,true
+1220,1450,I10,Essential (primary) hypertension,5,true,true
+1221,1153,S93,Sprain of ankle,1,false,true
+1222,271,I10,Essential (primary) hypertension,5,true,true
+1223,1403,S93,Sprain of ankle,5,false,true
+1224,1415,I10,Essential (primary) hypertension,2,true,true
+1225,208,E11,Type 2 diabetes mellitus,4,true,true
+1226,208,Z00,General medical exam,4,false,false
+1227,1270,J06,Acute upper respiratory infection,5,false,true
+1228,469,I20,Angina pectoris,4,true,true
+1229,469,E78,Disorders of lipoprotein metabolism,3,true,false
+1230,1196,Z00,General medical exam,5,false,true
+1231,1196,R07,Chest pain,4,false,false
+1232,458,Z00,General medical exam,2,false,true
+1233,375,Z00,General medical exam,5,false,true
+1234,620,I20,Angina pectoris,4,true,true
+1235,620,J06,Acute upper respiratory infection,1,false,false
+1236,772,M54,Low back pain,4,false,true
+1237,362,J06,Acute upper respiratory infection,1,false,true
+1238,794,J06,Acute upper respiratory infection,3,false,true
+1239,794,J45,Asthma,3,true,false
+1240,511,E11,Type 2 diabetes mellitus,3,true,true
+1241,996,J45,Asthma,1,true,true
+1242,988,J06,Acute upper respiratory infection,1,false,true
+1243,408,E11,Type 2 diabetes mellitus,3,true,true
+1244,408,Z00,General medical exam,2,false,false
+1245,318,R07,Chest pain,1,false,true
+1246,225,S93,Sprain of ankle,2,false,true
+1247,874,Z00,General medical exam,2,false,true
+1248,679,R07,Chest pain,1,false,true
+1249,1232,J45,Asthma,1,true,true
+1250,595,Z00,General medical exam,1,false,true
+1251,82,E11,Type 2 diabetes mellitus,5,true,true
+1252,334,R07,Chest pain,3,false,true
+1253,601,R07,Chest pain,1,false,true
+1254,926,E78,Disorders of lipoprotein metabolism,4,true,true
+1255,926,J45,Asthma,2,true,false
+1256,1006,E11,Type 2 diabetes mellitus,5,true,true
+1257,1006,S93,Sprain of ankle,5,false,false
+1258,241,I10,Essential (primary) hypertension,3,true,true
+1259,1200,J45,Asthma,5,true,true
+1260,1200,R07,Chest pain,2,false,false
+1261,100,S93,Sprain of ankle,5,false,true
+1262,1098,R07,Chest pain,2,false,true
+1263,1098,J45,Asthma,5,true,false
+1264,1158,I20,Angina pectoris,1,true,true
+1265,563,R07,Chest pain,2,false,true
+1266,949,J45,Asthma,2,true,true
+1267,372,J06,Acute upper respiratory infection,5,false,true
+1268,1029,I20,Angina pectoris,5,true,true
+1269,142,M54,Low back pain,2,false,true
+1270,911,J06,Acute upper respiratory infection,1,false,true
+1271,1037,I20,Angina pectoris,3,true,true
+1272,58,I20,Angina pectoris,2,true,true
+1273,1320,R07,Chest pain,1,false,true
+1274,1320,E11,Type 2 diabetes mellitus,4,true,false
+1275,1334,E78,Disorders of lipoprotein metabolism,2,true,true
+1276,1334,M54,Low back pain,1,false,false
+1277,1334,I10,Essential (primary) hypertension,2,true,false
+1278,1257,M54,Low back pain,1,false,true
+1279,444,J06,Acute upper respiratory infection,2,false,true
+1280,925,J06,Acute upper respiratory infection,4,false,true
+1281,925,J45,Asthma,3,true,false
+1282,635,J06,Acute upper respiratory infection,2,false,true
+1283,635,E11,Type 2 diabetes mellitus,3,true,false
+1284,71,I10,Essential (primary) hypertension,5,true,true
+1285,71,J06,Acute upper respiratory infection,1,false,false
+1286,1237,I10,Essential (primary) hypertension,4,true,true
+1287,495,M54,Low back pain,1,false,true
+1288,691,I10,Essential (primary) hypertension,3,true,true
+1289,778,Z00,General medical exam,4,false,true
+1290,778,M54,Low back pain,4,false,false
+1291,193,S93,Sprain of ankle,5,false,true
+1292,503,R07,Chest pain,2,false,true
+1293,170,E11,Type 2 diabetes mellitus,1,true,true
+1294,189,Z00,General medical exam,1,false,true
+1295,1114,E11,Type 2 diabetes mellitus,4,true,true
+1296,517,Z00,General medical exam,1,false,true
+1297,973,J06,Acute upper respiratory infection,2,false,true
+1298,973,R07,Chest pain,1,false,false
+1299,999,I10,Essential (primary) hypertension,2,true,true
+1300,999,I20,Angina pectoris,5,true,false
+1301,779,E11,Type 2 diabetes mellitus,4,true,true
+1302,779,S93,Sprain of ankle,2,false,false
+1303,1005,E11,Type 2 diabetes mellitus,2,true,true
+1304,719,S93,Sprain of ankle,1,false,true
+1305,719,J45,Asthma,5,true,false
+1306,1203,S93,Sprain of ankle,5,false,true
+1307,866,S93,Sprain of ankle,4,false,true
+1308,866,Z00,General medical exam,1,false,false
+1309,1104,S93,Sprain of ankle,2,false,true
+1310,786,R07,Chest pain,4,false,true
+1311,970,I10,Essential (primary) hypertension,3,true,true
+1312,524,I20,Angina pectoris,3,true,true
+1313,1347,J45,Asthma,4,true,true
+1314,1373,M54,Low back pain,3,false,true
+1315,655,M54,Low back pain,2,false,true
+1316,1024,E78,Disorders of lipoprotein metabolism,1,true,true
+1317,65,Z00,General medical exam,4,false,true
+1318,1007,M54,Low back pain,2,false,true
+1319,1395,S93,Sprain of ankle,4,false,true
+1320,1395,J06,Acute upper respiratory infection,1,false,false
+1321,1260,J06,Acute upper respiratory infection,3,false,true
+1322,1301,S93,Sprain of ankle,2,false,true
+1323,980,E78,Disorders of lipoprotein metabolism,3,true,true
+1324,980,R07,Chest pain,3,false,false
+1325,1269,E11,Type 2 diabetes mellitus,5,true,true
+1326,878,I10,Essential (primary) hypertension,4,true,true
+1327,878,R07,Chest pain,5,false,false
+1328,427,Z00,General medical exam,2,false,true
+1329,427,E11,Type 2 diabetes mellitus,2,true,false
+1330,427,S93,Sprain of ankle,3,false,false
+1331,703,E11,Type 2 diabetes mellitus,3,true,true
+1332,703,S93,Sprain of ankle,2,false,false
+1333,1224,E78,Disorders of lipoprotein metabolism,2,true,true
+1334,22,I20,Angina pectoris,2,true,true
+1335,22,J45,Asthma,3,true,false
+1336,733,E78,Disorders of lipoprotein metabolism,5,true,true
+1337,865,M54,Low back pain,3,false,true
+1338,244,I10,Essential (primary) hypertension,1,true,true
+1339,244,M54,Low back pain,1,false,false
+1340,520,E78,Disorders of lipoprotein metabolism,4,true,true
+1341,520,R07,Chest pain,4,false,false
+1342,147,I20,Angina pectoris,3,true,true
+1343,381,S93,Sprain of ankle,4,false,true
+1344,381,I20,Angina pectoris,3,true,false
+1345,248,S93,Sprain of ankle,3,false,true
+1346,248,I20,Angina pectoris,2,true,false
+1347,64,M54,Low back pain,4,false,true
+1348,34,J45,Asthma,3,true,true
+1349,49,Z00,General medical exam,5,false,true
+1350,392,E11,Type 2 diabetes mellitus,4,true,true
+1351,198,I20,Angina pectoris,2,true,true
+1352,1308,E78,Disorders of lipoprotein metabolism,3,true,true
+1353,1110,R07,Chest pain,1,false,true
+1354,429,Z00,General medical exam,3,false,true
+1355,621,E78,Disorders of lipoprotein metabolism,2,true,true
+1356,832,Z00,General medical exam,3,false,true
+1357,832,J06,Acute upper respiratory infection,3,false,false
+1358,628,S93,Sprain of ankle,3,false,true
+1359,148,J06,Acute upper respiratory infection,2,false,true
+1360,148,E11,Type 2 diabetes mellitus,1,true,false
+1361,1015,I20,Angina pectoris,2,true,true
+1362,221,Z00,General medical exam,1,false,true
+1363,1034,S93,Sprain of ankle,1,false,true
+1364,2,I20,Angina pectoris,3,true,true
+1365,2,I10,Essential (primary) hypertension,5,true,false
+1366,319,M54,Low back pain,2,false,true
+1367,930,E11,Type 2 diabetes mellitus,3,true,true
+1368,930,I20,Angina pectoris,3,true,false
+1369,1312,I10,Essential (primary) hypertension,4,true,true
+1370,463,M54,Low back pain,4,false,true
+1371,218,I10,Essential (primary) hypertension,1,true,true
+1372,1429,E11,Type 2 diabetes mellitus,4,true,true
+1373,720,E78,Disorders of lipoprotein metabolism,2,true,true
+1374,720,J06,Acute upper respiratory infection,1,false,false
+1375,449,R07,Chest pain,4,false,true
+1376,805,R07,Chest pain,3,false,true
+1377,1346,M54,Low back pain,3,false,true
+1378,1072,I20,Angina pectoris,4,true,true
+1379,1072,J06,Acute upper respiratory infection,5,false,false
+1380,1124,I20,Angina pectoris,4,true,true
+1381,1124,Z00,General medical exam,1,false,false
+1382,667,M54,Low back pain,2,false,true
+1383,240,I10,Essential (primary) hypertension,4,true,true
+1384,240,R07,Chest pain,3,false,false
+1385,686,J06,Acute upper respiratory infection,4,false,true
+1386,686,M54,Low back pain,4,false,false
+1387,338,Z00,General medical exam,4,false,true
+1388,1362,E78,Disorders of lipoprotein metabolism,4,true,true
+1389,1128,J45,Asthma,1,true,true
+1390,522,I10,Essential (primary) hypertension,1,true,true
+1391,9,E78,Disorders of lipoprotein metabolism,4,true,true
+1392,9,J06,Acute upper respiratory infection,5,false,false
+1393,213,E78,Disorders of lipoprotein metabolism,3,true,true
+1394,1065,I10,Essential (primary) hypertension,1,true,true
+1395,86,J06,Acute upper respiratory infection,4,false,true
+1396,1115,J06,Acute upper respiratory infection,1,false,true
+1397,1115,Z00,General medical exam,3,false,false
+1398,230,J45,Asthma,2,true,true
+1399,859,I10,Essential (primary) hypertension,5,true,true
+1400,168,Z00,General medical exam,1,false,true
+1401,812,M54,Low back pain,5,false,true
+1402,812,S93,Sprain of ankle,1,false,false
+1403,286,J06,Acute upper respiratory infection,1,false,true
+1404,1175,M54,Low back pain,4,false,true
+1405,327,E78,Disorders of lipoprotein metabolism,2,true,true
+1406,1296,S93,Sprain of ankle,2,false,true
+1407,1107,I10,Essential (primary) hypertension,5,true,true
+1408,1107,J06,Acute upper respiratory infection,4,false,false
+1409,1227,E78,Disorders of lipoprotein metabolism,3,true,true
+1410,1227,J06,Acute upper respiratory infection,5,false,false
+1411,1281,M54,Low back pain,2,false,true
+1412,1038,J06,Acute upper respiratory infection,4,false,true
+1413,704,Z00,General medical exam,2,false,true
+1414,88,Z00,General medical exam,1,false,true
+1415,88,J06,Acute upper respiratory infection,3,false,false
+1416,1394,J45,Asthma,2,true,true
+1417,1105,M54,Low back pain,2,false,true
+1418,1105,J06,Acute upper respiratory infection,4,false,false
+1419,956,R07,Chest pain,3,false,true
+1420,1322,J45,Asthma,1,true,true
+1421,1322,S93,Sprain of ankle,5,false,false
+1422,1322,E11,Type 2 diabetes mellitus,4,true,false
+1423,282,J06,Acute upper respiratory infection,4,false,true
+1424,519,E11,Type 2 diabetes mellitus,5,true,true
+1425,1234,M54,Low back pain,1,false,true
+1426,1234,S93,Sprain of ankle,1,false,false
+1427,885,E11,Type 2 diabetes mellitus,2,true,true
+1428,738,E78,Disorders of lipoprotein metabolism,5,true,true
+1429,836,R07,Chest pain,5,false,true
+1430,1111,J06,Acute upper respiratory infection,1,false,true
+1431,1384,J45,Asthma,5,true,true
+1432,1384,S93,Sprain of ankle,3,false,false
+1433,1384,I20,Angina pectoris,4,true,false
+1434,303,E78,Disorders of lipoprotein metabolism,4,true,true
+1435,599,J06,Acute upper respiratory infection,2,false,true
+1436,599,Z00,General medical exam,2,false,false
+1437,958,J06,Acute upper respiratory infection,5,false,true
+1438,958,Z00,General medical exam,1,false,false
+1439,958,R07,Chest pain,1,false,false
+1440,1189,I20,Angina pectoris,2,true,true
+1441,1189,Z00,General medical exam,3,false,false
+1442,834,Z00,General medical exam,2,false,true
+1443,711,J06,Acute upper respiratory infection,3,false,true
+1444,711,Z00,General medical exam,4,false,false
+1445,657,J06,Acute upper respiratory infection,5,false,true
+1446,299,E78,Disorders of lipoprotein metabolism,1,true,true
+1447,299,M54,Low back pain,4,false,false
+1448,299,Z00,General medical exam,2,false,false
+1449,761,J45,Asthma,1,true,true
+1450,761,M54,Low back pain,1,false,false
+1451,765,I20,Angina pectoris,4,true,true
+1452,336,J45,Asthma,3,true,true
+1453,1116,M54,Low back pain,1,false,true
+1454,968,E78,Disorders of lipoprotein metabolism,2,true,true
+1455,935,I20,Angina pectoris,5,true,true
+1456,935,E11,Type 2 diabetes mellitus,3,true,false
+1457,1225,E11,Type 2 diabetes mellitus,2,true,true
+1458,182,J06,Acute upper respiratory infection,1,false,true
+1459,182,S93,Sprain of ankle,5,false,false
+1460,587,S93,Sprain of ankle,5,false,true
+1461,587,M54,Low back pain,4,false,false
+1462,475,S93,Sprain of ankle,1,false,true
+1463,1001,I20,Angina pectoris,4,true,true
+1464,1440,E78,Disorders of lipoprotein metabolism,3,true,true
+1465,1145,J06,Acute upper respiratory infection,1,false,true
+1466,892,S93,Sprain of ankle,3,false,true
+1467,1154,Z00,General medical exam,3,false,true
+1468,1487,I20,Angina pectoris,1,true,true
+1469,1332,E11,Type 2 diabetes mellitus,5,true,true
+1470,4,Z00,General medical exam,5,false,true
+1471,4,M54,Low back pain,3,false,false
+1472,1413,J45,Asthma,3,true,true
+1473,481,I10,Essential (primary) hypertension,1,true,true
+1474,481,J45,Asthma,2,true,false
+1475,557,J06,Acute upper respiratory infection,4,false,true
+1476,1375,I10,Essential (primary) hypertension,1,true,true
+1477,1375,E11,Type 2 diabetes mellitus,2,true,false
+1478,1375,J45,Asthma,1,true,false
+1479,416,E11,Type 2 diabetes mellitus,2,true,true
+1480,982,S93,Sprain of ankle,5,false,true
+1481,1473,R07,Chest pain,5,false,true
+1482,577,S93,Sprain of ankle,1,false,true
+1483,1454,R07,Chest pain,4,false,true
+1484,576,J06,Acute upper respiratory infection,4,false,true
+1485,130,J45,Asthma,2,true,true
+1486,1345,Z00,General medical exam,2,false,true
+1487,91,S93,Sprain of ankle,1,false,true
+1488,1182,E78,Disorders of lipoprotein metabolism,5,true,true
+1489,28,R07,Chest pain,3,false,true
+1490,28,J45,Asthma,2,true,false
+1491,28,S93,Sprain of ankle,2,false,false
+1492,954,Z00,General medical exam,2,false,true
+1493,954,I20,Angina pectoris,1,true,false
+1494,1019,S93,Sprain of ankle,3,false,true
+1495,77,I10,Essential (primary) hypertension,5,true,true
+1496,62,Z00,General medical exam,3,false,true
+1497,773,E11,Type 2 diabetes mellitus,2,true,true
+1498,1389,E11,Type 2 diabetes mellitus,5,true,true
+1499,815,I10,Essential (primary) hypertension,3,true,true
+1500,134,S93,Sprain of ankle,3,false,true
+1501,47,Z00,General medical exam,4,false,true
+1502,47,J45,Asthma,1,true,false
+1503,47,I20,Angina pectoris,1,true,false
+1504,531,S93,Sprain of ankle,5,false,true
+1505,1338,I20,Angina pectoris,3,true,true
+1506,510,S93,Sprain of ankle,4,false,true
+1507,1211,Z00,General medical exam,4,false,true
+1508,196,I20,Angina pectoris,1,true,true
+1509,494,M54,Low back pain,4,false,true
+1510,29,S93,Sprain of ankle,3,false,true
+1511,29,I10,Essential (primary) hypertension,3,true,false
+1512,648,S93,Sprain of ankle,2,false,true
+1513,15,M54,Low back pain,4,false,true
+1514,1316,Z00,General medical exam,4,false,true
+1515,706,Z00,General medical exam,4,false,true
+1516,706,S93,Sprain of ankle,4,false,false
+1517,706,J06,Acute upper respiratory infection,1,false,false
+1518,112,Z00,General medical exam,3,false,true
+1519,1328,S93,Sprain of ankle,2,false,true
+1520,1046,I10,Essential (primary) hypertension,3,true,true
+1521,459,I10,Essential (primary) hypertension,2,true,true
+1522,365,E11,Type 2 diabetes mellitus,2,true,true
+1523,1351,J45,Asthma,4,true,true
+1524,1280,S93,Sprain of ankle,3,false,true
+1525,207,E11,Type 2 diabetes mellitus,3,true,true
+1526,1220,R07,Chest pain,5,false,true
+1527,584,Z00,General medical exam,5,false,true
+1528,584,E78,Disorders of lipoprotein metabolism,4,true,false
+1529,312,I20,Angina pectoris,4,true,true
+1530,1265,M54,Low back pain,3,false,true
+1531,106,I20,Angina pectoris,3,true,true
+1532,106,Z00,General medical exam,3,false,false
+1533,106,M54,Low back pain,1,false,false
+1534,345,I20,Angina pectoris,4,true,true
+1535,345,E11,Type 2 diabetes mellitus,5,true,false
+1536,1235,Z00,General medical exam,5,false,true
+1537,1235,M54,Low back pain,2,false,false
+1538,797,I20,Angina pectoris,5,true,true
+1539,797,Z00,General medical exam,4,false,false
+1540,1459,Z00,General medical exam,3,false,true
+1541,1049,I20,Angina pectoris,5,true,true
+1542,1049,I10,Essential (primary) hypertension,5,true,false
+1543,501,M54,Low back pain,1,false,true
+1544,452,R07,Chest pain,4,false,true
+1545,373,J45,Asthma,2,true,true
+1546,825,R07,Chest pain,1,false,true
+1547,825,Z00,General medical exam,2,false,false
+1548,825,I20,Angina pectoris,2,true,false
+1549,1201,I10,Essential (primary) hypertension,5,true,true
+1550,1452,I10,Essential (primary) hypertension,2,true,true
+1551,8,J45,Asthma,1,true,true
+1552,1344,I20,Angina pectoris,5,true,true
+1553,36,I20,Angina pectoris,4,true,true
+1554,228,J45,Asthma,5,true,true
+1555,546,J06,Acute upper respiratory infection,1,false,true
+1556,1028,I10,Essential (primary) hypertension,3,true,true
+1557,1144,S93,Sprain of ankle,3,false,true
+1558,83,E11,Type 2 diabetes mellitus,2,true,true
+1559,324,M54,Low back pain,1,false,true
+1560,324,I10,Essential (primary) hypertension,2,true,false
+1561,933,E78,Disorders of lipoprotein metabolism,2,true,true
+1562,933,E11,Type 2 diabetes mellitus,1,true,false
+1563,256,J45,Asthma,3,true,true
+1564,692,E78,Disorders of lipoprotein metabolism,5,true,true
+1565,692,R07,Chest pain,4,false,false
+1566,650,Z00,General medical exam,3,false,true
+1567,366,J45,Asthma,1,true,true
+1568,849,S93,Sprain of ankle,1,false,true
+1569,1242,Z00,General medical exam,1,false,true
+1570,1242,M54,Low back pain,3,false,false
+1571,1064,R07,Chest pain,2,false,true
+1572,1064,I20,Angina pectoris,3,true,false
+1573,532,S93,Sprain of ankle,4,false,true
+1574,169,E11,Type 2 diabetes mellitus,2,true,true
+1575,915,R07,Chest pain,1,false,true
+1576,915,E78,Disorders of lipoprotein metabolism,2,true,false
+1577,1386,J06,Acute upper respiratory infection,2,false,true
+1578,1187,J06,Acute upper respiratory infection,1,false,true
+1579,1187,Z00,General medical exam,2,false,false
+1580,132,J45,Asthma,3,true,true
+1581,1309,S93,Sprain of ankle,2,false,true
+1582,486,I10,Essential (primary) hypertension,3,true,true
+1583,818,J45,Asthma,5,true,true
+1584,269,S93,Sprain of ankle,5,false,true
+1585,1438,I10,Essential (primary) hypertension,3,true,true
+1586,1438,R07,Chest pain,2,false,false
+1587,876,I20,Angina pectoris,4,true,true
+1588,114,I10,Essential (primary) hypertension,1,true,true
+1589,114,J06,Acute upper respiratory infection,4,false,false
+1590,1489,I20,Angina pectoris,1,true,true
+1591,1125,M54,Low back pain,1,false,true
+1592,790,E78,Disorders of lipoprotein metabolism,1,true,true
+1593,443,R07,Chest pain,3,false,true
+1594,483,J06,Acute upper respiratory infection,5,false,true
+1595,483,Z00,General medical exam,5,false,false
+1596,1212,S93,Sprain of ankle,3,false,true
+1597,1212,Z00,General medical exam,2,false,false
+1598,410,E78,Disorders of lipoprotein metabolism,2,true,true
+1599,236,J06,Acute upper respiratory infection,5,false,true
+1600,1461,Z00,General medical exam,2,false,true
+1601,1461,M54,Low back pain,1,false,false
+1602,1461,I10,Essential (primary) hypertension,2,true,false
+1603,666,Z00,General medical exam,1,false,true
+1604,89,I10,Essential (primary) hypertension,2,true,true
+1605,528,M54,Low back pain,3,false,true
+1606,974,J45,Asthma,1,true,true
+1607,529,E11,Type 2 diabetes mellitus,4,true,true
+1608,529,S93,Sprain of ankle,3,false,false
+1609,1483,I10,Essential (primary) hypertension,4,true,true
+1610,1483,J45,Asthma,2,true,false
+1611,734,Z00,General medical exam,3,false,true
+1612,734,E78,Disorders of lipoprotein metabolism,2,true,false
+1613,317,I10,Essential (primary) hypertension,3,true,true
+1614,317,J06,Acute upper respiratory infection,3,false,false
+1615,1219,E11,Type 2 diabetes mellitus,2,true,true
+1616,1276,Z00,General medical exam,3,false,true
+1617,1276,R07,Chest pain,4,false,false
+1618,879,I10,Essential (primary) hypertension,2,true,true
+1619,3,J06,Acute upper respiratory infection,1,false,true
+1620,360,I20,Angina pectoris,4,true,true
+1621,33,Z00,General medical exam,1,false,true
+1622,355,J06,Acute upper respiratory infection,2,false,true
+1623,1458,J06,Acute upper respiratory infection,3,false,true
+1624,1383,E78,Disorders of lipoprotein metabolism,1,true,true
+1625,1222,S93,Sprain of ankle,3,false,true
+1626,810,R07,Chest pain,4,false,true
+1627,1422,E11,Type 2 diabetes mellitus,4,true,true
+1628,1422,J45,Asthma,3,true,false
+1629,884,S93,Sprain of ankle,5,false,true
+1630,884,E11,Type 2 diabetes mellitus,5,true,false
+1631,290,J06,Acute upper respiratory infection,1,false,true
+1632,290,I20,Angina pectoris,4,true,false
+1633,350,R07,Chest pain,2,false,true
+1634,1238,J45,Asthma,2,true,true
+1635,983,J45,Asthma,3,true,true
+1636,983,J06,Acute upper respiratory infection,5,false,false
+1637,1294,E11,Type 2 diabetes mellitus,2,true,true
+1638,1294,J06,Acute upper respiratory infection,3,false,false
+1639,570,Z00,General medical exam,3,false,true
+1640,87,R07,Chest pain,3,false,true
+1641,1357,R07,Chest pain,2,false,true
+1642,1357,J06,Acute upper respiratory infection,4,false,false
+1643,710,M54,Low back pain,4,false,true
+1644,685,E11,Type 2 diabetes mellitus,2,true,true
+1645,249,E11,Type 2 diabetes mellitus,1,true,true
+1646,379,E11,Type 2 diabetes mellitus,5,true,true
+1647,379,R07,Chest pain,1,false,false
+1648,379,J45,Asthma,2,true,false
+1649,40,R07,Chest pain,4,false,true
+1650,813,Z00,General medical exam,1,false,true
+1651,813,I10,Essential (primary) hypertension,4,true,false
+1652,266,J45,Asthma,1,true,true
+1653,266,I20,Angina pectoris,2,true,false
+1654,347,E78,Disorders of lipoprotein metabolism,1,true,true
+1655,497,Z00,General medical exam,5,false,true
+1656,1250,E78,Disorders of lipoprotein metabolism,2,true,true
+1657,326,E11,Type 2 diabetes mellitus,4,true,true
+1658,1120,J06,Acute upper respiratory infection,2,false,true
+1659,727,S93,Sprain of ankle,2,false,true
+1660,727,I20,Angina pectoris,2,true,false
+1661,867,J06,Acute upper respiratory infection,2,false,true
+1662,824,I20,Angina pectoris,2,true,true
+1663,967,S93,Sprain of ankle,2,false,true
+1664,75,E78,Disorders of lipoprotein metabolism,3,true,true
+1665,978,S93,Sprain of ankle,2,false,true
+1666,1356,I10,Essential (primary) hypertension,2,true,true
+1667,1356,R07,Chest pain,2,false,false
+1668,574,I20,Angina pectoris,1,true,true
+1669,574,Z00,General medical exam,3,false,false
+1670,574,J45,Asthma,5,true,false
+1671,1405,J45,Asthma,5,true,true
+1672,1405,R07,Chest pain,5,false,false
+1673,760,I10,Essential (primary) hypertension,4,true,true
+1674,760,I20,Angina pectoris,1,true,false
+1675,1249,I10,Essential (primary) hypertension,5,true,true
+1676,1249,E78,Disorders of lipoprotein metabolism,4,true,false
+1677,695,E78,Disorders of lipoprotein metabolism,5,true,true
+1678,695,E11,Type 2 diabetes mellitus,3,true,false
+1679,411,J45,Asthma,4,true,true
+1680,561,J06,Acute upper respiratory infection,4,false,true
+1681,959,M54,Low back pain,2,false,true
+1682,651,Z00,General medical exam,4,false,true
+1683,651,E78,Disorders of lipoprotein metabolism,2,true,false
+1684,1267,J45,Asthma,4,true,true
+1685,1471,J06,Acute upper respiratory infection,2,false,true
+1686,74,Z00,General medical exam,1,false,true
+1687,74,J06,Acute upper respiratory infection,4,false,false
+1688,194,S93,Sprain of ankle,3,false,true
+1689,939,J06,Acute upper respiratory infection,5,false,true
+1690,627,E78,Disorders of lipoprotein metabolism,5,true,true
+1691,473,J06,Acute upper respiratory infection,5,false,true
+1692,473,Z00,General medical exam,3,false,false
+1693,14,E78,Disorders of lipoprotein metabolism,4,true,true
+1694,649,J06,Acute upper respiratory infection,5,false,true
+1695,507,Z00,General medical exam,4,false,true
+1696,591,M54,Low back pain,4,false,true
+1697,333,J06,Acute upper respiratory infection,4,false,true
+1698,197,Z00,General medical exam,3,false,true
+1699,1117,J06,Acute upper respiratory infection,1,false,true
+1700,1136,E11,Type 2 diabetes mellitus,3,true,true
+1701,309,Z00,General medical exam,5,false,true
+1702,910,R07,Chest pain,3,false,true
+1703,701,M54,Low back pain,1,false,true
+1704,1306,R07,Chest pain,1,false,true
+1705,665,Z00,General medical exam,5,false,true
+1706,846,M54,Low back pain,1,false,true
+1707,846,J06,Acute upper respiratory infection,1,false,false
+1708,987,J06,Acute upper respiratory infection,1,false,true
+1709,827,J06,Acute upper respiratory infection,3,false,true
+1710,827,E11,Type 2 diabetes mellitus,3,true,false
+1711,1253,E11,Type 2 diabetes mellitus,3,true,true
+1712,1385,S93,Sprain of ankle,5,false,true
+1713,864,J45,Asthma,4,true,true
+1714,1121,I10,Essential (primary) hypertension,1,true,true
+1715,1311,E11,Type 2 diabetes mellitus,3,true,true
+1716,1311,R07,Chest pain,3,false,false
+1717,1304,I10,Essential (primary) hypertension,4,true,true
+1718,1467,I20,Angina pectoris,2,true,true
+1719,305,I10,Essential (primary) hypertension,4,true,true
+1720,305,Z00,General medical exam,2,false,false
+1721,66,R07,Chest pain,4,false,true
+1722,260,R07,Chest pain,4,false,true
+1723,1112,E78,Disorders of lipoprotein metabolism,5,true,true
+1724,726,S93,Sprain of ankle,4,false,true
+1725,328,S93,Sprain of ankle,3,false,true
+1726,10,E11,Type 2 diabetes mellitus,2,true,true
+1727,10,S93,Sprain of ankle,2,false,false
+1728,167,J06,Acute upper respiratory infection,1,false,true
+1729,1151,S93,Sprain of ankle,2,false,true
+1730,521,M54,Low back pain,2,false,true
+1731,543,E11,Type 2 diabetes mellitus,1,true,true
+1732,116,Z00,General medical exam,3,false,true
+1733,1272,E11,Type 2 diabetes mellitus,3,true,true
+1734,728,R07,Chest pain,1,false,true
+1735,728,E11,Type 2 diabetes mellitus,4,true,false
+1736,1366,J45,Asthma,4,true,true
+1737,1366,J06,Acute upper respiratory infection,5,false,false
+1738,60,Z00,General medical exam,3,false,true
+1739,923,R07,Chest pain,1,false,true
+1740,553,R07,Chest pain,2,false,true
+1741,921,R07,Chest pain,1,false,true
+1742,1497,S93,Sprain of ankle,4,false,true
+1743,669,J06,Acute upper respiratory infection,1,false,true
+1744,678,E78,Disorders of lipoprotein metabolism,2,true,true
+1745,107,R07,Chest pain,2,false,true
+1746,107,E78,Disorders of lipoprotein metabolism,5,true,false
+1747,699,E11,Type 2 diabetes mellitus,1,true,true
+1748,122,I10,Essential (primary) hypertension,3,true,true
+1749,1448,I20,Angina pectoris,5,true,true
+1750,1448,M54,Low back pain,2,false,false
+1751,1012,I10,Essential (primary) hypertension,3,true,true
+1752,1060,J06,Acute upper respiratory infection,4,false,true
+1753,436,Z00,General medical exam,5,false,true
+1754,436,J06,Acute upper respiratory infection,5,false,false
+1755,280,J45,Asthma,4,true,true
+1756,268,S93,Sprain of ankle,2,false,true
+1757,995,S93,Sprain of ankle,2,false,true
+1758,995,M54,Low back pain,2,false,false
+1759,234,M54,Low back pain,5,false,true
+1760,234,R07,Chest pain,4,false,false
+1761,645,M54,Low back pain,2,false,true
+1762,401,S93,Sprain of ankle,5,false,true
+1763,401,E11,Type 2 diabetes mellitus,3,true,false
+1764,101,R07,Chest pain,4,false,true
+1765,609,J45,Asthma,1,true,true
+1766,141,R07,Chest pain,3,false,true
+1767,1339,E11,Type 2 diabetes mellitus,2,true,true
+1768,1339,I10,Essential (primary) hypertension,2,true,false
+1769,1339,Z00,General medical exam,5,false,false
+1770,109,M54,Low back pain,5,false,true
+1771,109,Z00,General medical exam,2,false,false
+1772,905,R07,Chest pain,5,false,true
+1773,718,M54,Low back pain,2,false,true
+1774,718,E78,Disorders of lipoprotein metabolism,4,true,false
+1775,1382,E11,Type 2 diabetes mellitus,4,true,true
+1776,1382,R07,Chest pain,3,false,false
+1777,774,I10,Essential (primary) hypertension,4,true,true
+1778,774,S93,Sprain of ankle,4,false,false
+1779,185,I10,Essential (primary) hypertension,4,true,true
+1780,893,E78,Disorders of lipoprotein metabolism,1,true,true
+1781,893,J06,Acute upper respiratory infection,5,false,false
+1782,214,I20,Angina pectoris,2,true,true
+1783,792,Z00,General medical exam,4,false,true
+1784,792,J06,Acute upper respiratory infection,5,false,false
+1785,143,S93,Sprain of ankle,1,false,true
+1786,254,R07,Chest pain,1,false,true
+1787,1274,Z00,General medical exam,4,false,true
+1788,331,R07,Chest pain,2,false,true
+1789,989,I20,Angina pectoris,3,true,true
+1790,729,J06,Acute upper respiratory infection,1,false,true
+1791,367,J06,Acute upper respiratory infection,3,false,true
+1792,367,S93,Sprain of ankle,4,false,false
+1793,367,R07,Chest pain,5,false,false
+1794,430,J06,Acute upper respiratory infection,5,false,true
+1795,536,Z00,General medical exam,2,false,true
+1796,536,E11,Type 2 diabetes mellitus,3,true,false
+1797,442,I20,Angina pectoris,5,true,true
+1798,1409,Z00,General medical exam,2,false,true
+1799,1185,M54,Low back pain,5,false,true
+1800,492,S93,Sprain of ankle,1,false,true
+1801,853,I20,Angina pectoris,5,true,true
+1802,853,J06,Acute upper respiratory infection,5,false,false
+1803,1032,I20,Angina pectoris,4,true,true
+1804,895,Z00,General medical exam,4,false,true
+1805,1163,I20,Angina pectoris,1,true,true
+1806,707,Z00,General medical exam,4,false,true
+1807,707,S93,Sprain of ankle,1,false,false
+1808,505,R07,Chest pain,5,false,true
+1809,1113,J45,Asthma,3,true,true
+1810,1054,Z00,General medical exam,5,false,true
+1811,1475,I20,Angina pectoris,1,true,true
+1812,676,M54,Low back pain,1,false,true
+1813,676,R07,Chest pain,4,false,false
+1814,676,I20,Angina pectoris,4,true,false
+1815,1066,J45,Asthma,5,true,true
+1816,1190,E78,Disorders of lipoprotein metabolism,4,true,true
+1817,1190,M54,Low back pain,5,false,false
+1818,717,R07,Chest pain,1,false,true
+1819,1392,I20,Angina pectoris,3,true,true
+1820,1392,R07,Chest pain,3,false,false
+1821,1392,I10,Essential (primary) hypertension,3,true,false
+1822,668,Z00,General medical exam,2,false,true
+1823,535,R07,Chest pain,4,false,true
+1824,155,E78,Disorders of lipoprotein metabolism,1,true,true
+1825,155,J06,Acute upper respiratory infection,1,false,false
+1826,617,J06,Acute upper respiratory infection,4,false,true
+1827,63,S93,Sprain of ankle,3,false,true
+1828,637,I10,Essential (primary) hypertension,1,true,true
+1829,223,J06,Acute upper respiratory infection,5,false,true
+1830,223,I20,Angina pectoris,3,true,false
+1831,1160,E11,Type 2 diabetes mellitus,2,true,true
+1832,297,R07,Chest pain,5,false,true
+1833,164,I10,Essential (primary) hypertension,3,true,true
+1834,468,R07,Chest pain,5,false,true
+1835,145,Z00,General medical exam,4,false,true
+1836,579,E11,Type 2 diabetes mellitus,5,true,true
+1837,1479,M54,Low back pain,1,false,true
+1838,1317,J45,Asthma,3,true,true
+1839,1398,I10,Essential (primary) hypertension,2,true,true
+1840,1398,Z00,General medical exam,1,false,false
+1841,673,S93,Sprain of ankle,4,false,true
+1842,1443,Z00,General medical exam,3,false,true
+1843,1289,I10,Essential (primary) hypertension,3,true,true
+1844,31,E11,Type 2 diabetes mellitus,5,true,true
+1845,975,Z00,General medical exam,2,false,true
+1846,1159,R07,Chest pain,4,false,true
+1847,1159,I20,Angina pectoris,4,true,false
+1848,756,R07,Chest pain,4,false,true
+1849,909,I10,Essential (primary) hypertension,5,true,true
+1850,909,E11,Type 2 diabetes mellitus,4,true,false
+1851,108,I10,Essential (primary) hypertension,1,true,true
+1852,1016,M54,Low back pain,4,false,true
+1853,1008,E11,Type 2 diabetes mellitus,1,true,true
+1854,1162,I20,Angina pectoris,3,true,true
+1855,1466,I20,Angina pectoris,5,true,true
+1856,1466,J06,Acute upper respiratory infection,5,false,false
+1857,206,S93,Sprain of ankle,3,false,true
+1858,206,J45,Asthma,3,true,false
+1859,1156,R07,Chest pain,2,false,true
+1860,1156,S93,Sprain of ankle,3,false,false
+1861,1156,E78,Disorders of lipoprotein metabolism,1,true,false
+1862,739,J06,Acute upper respiratory infection,1,false,true
+1863,750,E78,Disorders of lipoprotein metabolism,5,true,true
+1864,470,J45,Asthma,2,true,true
+1865,1447,S93,Sprain of ankle,2,false,true
+1866,487,J06,Acute upper respiratory infection,1,false,true
+1867,341,E78,Disorders of lipoprotein metabolism,2,true,true
+1868,1101,I20,Angina pectoris,4,true,true
+1869,568,I20,Angina pectoris,3,true,true
+1870,568,J45,Asthma,4,true,false
+1871,1058,I20,Angina pectoris,3,true,true
+1872,1058,R07,Chest pain,3,false,false
+1873,969,M54,Low back pain,5,false,true
+1874,1088,J06,Acute upper respiratory infection,1,false,true
+1875,708,M54,Low back pain,2,false,true
+1876,708,R07,Chest pain,3,false,false
+1877,515,E11,Type 2 diabetes mellitus,2,true,true
+1878,554,E78,Disorders of lipoprotein metabolism,2,true,true
+1879,873,Z00,General medical exam,1,false,true
+1880,81,M54,Low back pain,4,false,true
+1881,1282,J06,Acute upper respiratory infection,1,false,true
+1882,560,E11,Type 2 diabetes mellitus,2,true,true
+1883,560,J45,Asthma,2,true,false
+1884,890,J45,Asthma,4,true,true
+1885,1284,I20,Angina pectoris,5,true,true
+1886,1097,M54,Low back pain,5,false,true
+1887,314,E78,Disorders of lipoprotein metabolism,3,true,true
+1888,37,J06,Acute upper respiratory infection,2,false,true
+1889,270,I20,Angina pectoris,2,true,true
+1890,908,E78,Disorders of lipoprotein metabolism,2,true,true
+1891,787,E78,Disorders of lipoprotein metabolism,4,true,true
+1892,787,E11,Type 2 diabetes mellitus,1,true,false
+1893,558,E78,Disorders of lipoprotein metabolism,5,true,true
+1894,558,J45,Asthma,1,true,false
+1895,558,Z00,General medical exam,4,false,false
+1896,752,E78,Disorders of lipoprotein metabolism,1,true,true
+1897,1380,I10,Essential (primary) hypertension,3,true,true
+1898,1149,E11,Type 2 diabetes mellitus,3,true,true
+1899,985,I20,Angina pectoris,3,true,true
+1900,315,E78,Disorders of lipoprotein metabolism,2,true,true
+1901,641,J06,Acute upper respiratory infection,3,false,true
+1902,552,R07,Chest pain,3,false,true
+1903,1100,J45,Asthma,1,true,true
+1904,20,I20,Angina pectoris,5,true,true
+1905,440,I20,Angina pectoris,3,true,true
+1906,1118,Z00,General medical exam,1,false,true
+1907,1118,M54,Low back pain,3,false,false
+1908,583,R07,Chest pain,5,false,true
+1909,1197,M54,Low back pain,1,false,true
+1910,45,S93,Sprain of ankle,1,false,true
+1911,293,E11,Type 2 diabetes mellitus,2,true,true
+1912,293,M54,Low back pain,5,false,false
+1913,183,J06,Acute upper respiratory infection,1,false,true
+1914,183,S93,Sprain of ankle,5,false,false
+1915,352,R07,Chest pain,2,false,true
+1916,348,R07,Chest pain,3,false,true
+1917,348,E11,Type 2 diabetes mellitus,2,true,false
+1918,604,J45,Asthma,2,true,true
+1919,603,R07,Chest pain,4,false,true
+1920,646,E11,Type 2 diabetes mellitus,3,true,true
+1921,1468,J45,Asthma,3,true,true
+1922,754,M54,Low back pain,3,false,true
+1923,1364,J45,Asthma,1,true,true
+1924,1364,R07,Chest pain,1,false,false
+1925,78,E11,Type 2 diabetes mellitus,3,true,true
+1926,1191,J45,Asthma,2,true,true
+1927,1021,S93,Sprain of ankle,4,false,true
+1928,593,J45,Asthma,4,true,true
+1929,407,J06,Acute upper respiratory infection,5,false,true
+1930,407,S93,Sprain of ankle,1,false,false
+1931,1418,M54,Low back pain,2,false,true
+1932,1418,Z00,General medical exam,5,false,false
+1933,1418,S93,Sprain of ankle,5,false,false
+1934,1495,S93,Sprain of ankle,4,false,true
+1935,5,E78,Disorders of lipoprotein metabolism,1,true,true
+1936,740,Z00,General medical exam,5,false,true
+1937,1243,I10,Essential (primary) hypertension,1,true,true
+1938,1243,E11,Type 2 diabetes mellitus,5,true,false
+1939,1089,E78,Disorders of lipoprotein metabolism,4,true,true
+1940,785,I10,Essential (primary) hypertension,5,true,true
+1941,578,E78,Disorders of lipoprotein metabolism,1,true,true
+1942,578,J06,Acute upper respiratory infection,1,false,false
+1943,1291,S93,Sprain of ankle,5,false,true
+1944,304,I20,Angina pectoris,2,true,true
+1945,966,S93,Sprain of ankle,3,false,true
+1946,1070,R07,Chest pain,3,false,true
+1947,1070,Z00,General medical exam,5,false,false
+1948,1268,Z00,General medical exam,5,false,true
+1949,1268,J45,Asthma,3,true,false
+1950,412,R07,Chest pain,3,false,true
+1951,313,J45,Asthma,5,true,true
+1952,313,E78,Disorders of lipoprotein metabolism,3,true,false
+1953,1342,J06,Acute upper respiratory infection,1,false,true
+1954,1342,R07,Chest pain,5,false,false
+1955,817,J06,Acute upper respiratory infection,1,false,true
+1956,1123,Z00,General medical exam,4,false,true
+1957,479,Z00,General medical exam,2,false,true
+1958,479,E11,Type 2 diabetes mellitus,3,true,false
+1959,1425,M54,Low back pain,5,false,true
+1960,1176,J45,Asthma,4,true,true
+1961,1176,E11,Type 2 diabetes mellitus,1,true,false
+1962,508,Z00,General medical exam,3,false,true
+1963,508,R07,Chest pain,3,false,false
+1964,121,E11,Type 2 diabetes mellitus,2,true,true
+1965,121,I20,Angina pectoris,4,true,false
+1966,61,J06,Acute upper respiratory infection,5,false,true
+1967,190,R07,Chest pain,2,false,true
+1968,190,E11,Type 2 diabetes mellitus,2,true,false
+1969,190,Z00,General medical exam,1,false,false
+1970,950,R07,Chest pain,3,false,true
+1971,851,R07,Chest pain,1,false,true
+1972,851,E11,Type 2 diabetes mellitus,5,true,false
+1973,222,J45,Asthma,5,true,true
+1974,680,E78,Disorders of lipoprotein metabolism,5,true,true
+1975,1457,I10,Essential (primary) hypertension,5,true,true
+1976,1407,Z00,General medical exam,2,false,true
+1977,30,J45,Asthma,5,true,true
+1978,30,Z00,General medical exam,1,false,false
+1979,696,J06,Acute upper respiratory infection,5,false,true
+1980,161,S93,Sprain of ankle,2,false,true
+1981,161,M54,Low back pain,3,false,false
+1982,1348,E78,Disorders of lipoprotein metabolism,5,true,true
+1983,611,I10,Essential (primary) hypertension,4,true,true
+1984,1174,I10,Essential (primary) hypertension,2,true,true
+1985,1174,E78,Disorders of lipoprotein metabolism,4,true,false
+1986,1174,M54,Low back pain,1,false,false
+1987,896,E11,Type 2 diabetes mellitus,5,true,true
+1988,896,Z00,General medical exam,2,false,false
+1989,672,E11,Type 2 diabetes mellitus,2,true,true
+1990,672,I10,Essential (primary) hypertension,5,true,false
+1991,540,Z00,General medical exam,4,false,true
+1992,291,E78,Disorders of lipoprotein metabolism,3,true,true
+1993,215,S93,Sprain of ankle,1,false,true
+1994,205,R07,Chest pain,3,false,true
+1995,596,E11,Type 2 diabetes mellitus,1,true,true
+1996,596,R07,Chest pain,1,false,false
+1997,997,I10,Essential (primary) hypertension,2,true,true
+1998,643,J45,Asthma,2,true,true
+1999,278,E78,Disorders of lipoprotein metabolism,5,true,true
+2000,358,S93,Sprain of ankle,4,false,true
+2001,51,J45,Asthma,1,true,true
+2002,1184,E78,Disorders of lipoprotein metabolism,5,true,true
+2003,749,S93,Sprain of ankle,2,false,true
+2004,749,M54,Low back pain,3,false,false
+2005,767,Z00,General medical exam,1,false,true
+2006,743,E78,Disorders of lipoprotein metabolism,3,true,true
+2007,743,R07,Chest pain,4,false,false
+2008,1207,I20,Angina pectoris,4,true,true
+2009,709,E11,Type 2 diabetes mellitus,3,true,true
+2010,402,S93,Sprain of ankle,5,false,true
+2011,402,M54,Low back pain,4,false,false
+2012,229,E78,Disorders of lipoprotein metabolism,3,true,true
+2013,152,E11,Type 2 diabetes mellitus,4,true,true
+2014,152,Z00,General medical exam,3,false,false
+2015,264,Z00,General medical exam,1,false,true
+2016,903,R07,Chest pain,2,false,true
+2017,1305,J06,Acute upper respiratory infection,4,false,true
+2018,683,J06,Acute upper respiratory infection,5,false,true
+2019,1240,S93,Sprain of ankle,4,false,true
+2020,308,M54,Low back pain,3,false,true
+2021,1333,E11,Type 2 diabetes mellitus,4,true,true
+2022,830,I20,Angina pectoris,4,true,true
+2023,830,E11,Type 2 diabetes mellitus,1,true,false
+2024,445,E11,Type 2 diabetes mellitus,5,true,true
+2025,828,J45,Asthma,3,true,true
+2026,828,E78,Disorders of lipoprotein metabolism,5,true,false
+2027,828,M54,Low back pain,3,false,false
+2028,1067,I20,Angina pectoris,1,true,true
+2029,1314,E11,Type 2 diabetes mellitus,5,true,true
+2030,1314,I10,Essential (primary) hypertension,5,true,false
+2031,1314,M54,Low back pain,1,false,false
+2032,265,M54,Low back pain,1,false,true
+2033,1492,J45,Asthma,4,true,true
+2034,863,J06,Acute upper respiratory infection,5,false,true
+2035,1247,I20,Angina pectoris,3,true,true
+2036,1247,Z00,General medical exam,4,false,false
+2037,783,Z00,General medical exam,2,false,true
+2038,117,M54,Low back pain,1,false,true
+2039,1047,Z00,General medical exam,1,false,true
+2040,607,S93,Sprain of ankle,3,false,true
+2041,480,Z00,General medical exam,1,false,true
+2042,1376,J06,Acute upper respiratory infection,5,false,true
+2043,1478,I20,Angina pectoris,5,true,true
+2044,1353,I20,Angina pectoris,3,true,true
+2045,272,E78,Disorders of lipoprotein metabolism,2,true,true
+2046,272,E11,Type 2 diabetes mellitus,3,true,false
+2047,1400,J45,Asthma,2,true,true
+2048,68,E11,Type 2 diabetes mellitus,3,true,true
+2049,68,J45,Asthma,2,true,false
+2050,216,S93,Sprain of ankle,5,false,true
+2051,944,E11,Type 2 diabetes mellitus,3,true,true
+2052,944,Z00,General medical exam,1,false,false
+2053,944,S93,Sprain of ankle,2,false,false
+2054,428,M54,Low back pain,5,false,true
+2055,1303,R07,Chest pain,1,false,true
+2056,1354,M54,Low back pain,5,false,true
+2057,200,E78,Disorders of lipoprotein metabolism,5,true,true
+2058,1397,M54,Low back pain,2,false,true
+2059,13,J45,Asthma,4,true,true
+2060,311,I20,Angina pectoris,1,true,true
+2061,46,I10,Essential (primary) hypertension,5,true,true
+2062,991,E11,Type 2 diabetes mellitus,3,true,true
+2063,916,S93,Sprain of ankle,1,false,true
+2064,1086,J06,Acute upper respiratory infection,4,false,true
+2065,283,I20,Angina pectoris,2,true,true
+2066,889,I20,Angina pectoris,2,true,true
+2067,889,E11,Type 2 diabetes mellitus,1,true,false
+2068,889,J06,Acute upper respiratory infection,5,false,false
+2069,647,E78,Disorders of lipoprotein metabolism,4,true,true
+2070,862,I10,Essential (primary) hypertension,3,true,true
+2071,955,E11,Type 2 diabetes mellitus,1,true,true
+2072,955,I10,Essential (primary) hypertension,4,true,false
+2073,339,I20,Angina pectoris,1,true,true
+2074,1080,J06,Acute upper respiratory infection,3,false,true
+2075,1244,M54,Low back pain,5,false,true
+2076,837,I10,Essential (primary) hypertension,5,true,true
+2077,608,Z00,General medical exam,3,false,true
+2078,758,J06,Acute upper respiratory infection,2,false,true
+2079,675,R07,Chest pain,1,false,true
+2080,675,J45,Asthma,5,true,false
+2081,1327,R07,Chest pain,2,false,true
+2082,1327,J45,Asthma,4,true,false
+2083,1476,Z00,General medical exam,2,false,true
+2084,1476,S93,Sprain of ankle,2,false,false
+2085,1476,M54,Low back pain,3,false,false
+2086,633,J45,Asthma,3,true,true
+2087,1167,J06,Acute upper respiratory infection,1,false,true
+2088,1167,I20,Angina pectoris,3,true,false
+2089,335,M54,Low back pain,4,false,true
+2090,335,J06,Acute upper respiratory infection,1,false,false
+2091,698,Z00,General medical exam,1,false,true
+2092,343,I20,Angina pectoris,4,true,true
+2093,1139,E11,Type 2 diabetes mellitus,4,true,true
+2094,460,J45,Asthma,1,true,true
+2095,1283,S93,Sprain of ankle,4,false,true
+2096,638,J06,Acute upper respiratory infection,1,false,true
+2097,1493,J06,Acute upper respiratory infection,1,false,true
+2098,1493,I10,Essential (primary) hypertension,5,true,false
+2099,1025,M54,Low back pain,4,false,true
+2100,26,S93,Sprain of ankle,1,false,true
+2101,26,J06,Acute upper respiratory infection,5,false,false
+2102,929,S93,Sprain of ankle,5,false,true
+2103,1095,I10,Essential (primary) hypertension,3,true,true
+2104,788,Z00,General medical exam,3,false,true
+2105,1417,E11,Type 2 diabetes mellitus,4,true,true
+2106,1239,E78,Disorders of lipoprotein metabolism,5,true,true
+2107,917,I10,Essential (primary) hypertension,5,true,true
+2108,917,J45,Asthma,4,true,false
+2109,917,M54,Low back pain,1,false,false
+2110,199,I10,Essential (primary) hypertension,4,true,true
+2111,340,E11,Type 2 diabetes mellitus,1,true,true
+2112,361,S93,Sprain of ankle,5,false,true
+2113,70,R07,Chest pain,4,false,true
+2114,808,S93,Sprain of ankle,2,false,true
+2115,808,J45,Asthma,2,true,false
+2116,489,I20,Angina pectoris,3,true,true
+2117,565,I20,Angina pectoris,1,true,true
+2118,565,S93,Sprain of ankle,4,false,false
+2119,364,J06,Acute upper respiratory infection,5,false,true
+2120,1172,E11,Type 2 diabetes mellitus,1,true,true
+2121,1172,J45,Asthma,4,true,false
+2122,860,M54,Low back pain,4,false,true
+2123,1279,J06,Acute upper respiratory infection,2,false,true
+2124,902,I20,Angina pectoris,2,true,true
+2125,902,J06,Acute upper respiratory infection,3,false,false
+2126,1490,S93,Sprain of ankle,1,false,true
+2127,55,J06,Acute upper respiratory infection,2,false,true
+2128,384,I20,Angina pectoris,2,true,true
+2129,384,E11,Type 2 diabetes mellitus,1,true,false
+2130,747,I20,Angina pectoris,4,true,true
+2131,150,J45,Asthma,4,true,true
+2132,150,J06,Acute upper respiratory infection,5,false,false
+2133,1229,J06,Acute upper respiratory infection,4,false,true
+2134,426,E78,Disorders of lipoprotein metabolism,3,true,true
+2135,1202,J06,Acute upper respiratory infection,4,false,true
+2136,1462,J45,Asthma,5,true,true
+2137,976,R07,Chest pain,2,false,true
+2138,976,I10,Essential (primary) hypertension,3,true,false
+2139,477,E78,Disorders of lipoprotein metabolism,3,true,true
+2140,477,R07,Chest pain,1,false,false
+2141,409,J06,Acute upper respiratory infection,1,false,true
+2142,660,E11,Type 2 diabetes mellitus,3,true,true
+2143,259,R07,Chest pain,4,false,true
+2144,259,E11,Type 2 diabetes mellitus,5,true,false
+2145,259,J06,Acute upper respiratory infection,4,false,false
+2146,1053,I20,Angina pectoris,3,true,true
+2147,1053,R07,Chest pain,4,false,false
+2148,1053,S93,Sprain of ankle,5,false,false
+2149,406,R07,Chest pain,4,false,true
+2150,310,J45,Asthma,4,true,true
+2151,998,I10,Essential (primary) hypertension,3,true,true
+2152,998,R07,Chest pain,4,false,false
+2153,998,I20,Angina pectoris,3,true,false
+2154,151,M54,Low back pain,4,false,true
+2155,654,R07,Chest pain,5,false,true
+2156,654,E11,Type 2 diabetes mellitus,1,true,false
+2157,1388,J45,Asthma,3,true,true
+2158,17,Z00,General medical exam,2,false,true
+2159,1432,I20,Angina pectoris,1,true,true
+2160,1195,Z00,General medical exam,5,false,true
+2161,1430,M54,Low back pain,5,false,true
+2162,1430,S93,Sprain of ankle,2,false,false
+2163,1188,E78,Disorders of lipoprotein metabolism,3,true,true
+2164,1188,M54,Low back pain,5,false,false
+2165,385,S93,Sprain of ankle,3,false,true
+2166,1143,I10,Essential (primary) hypertension,5,true,true
+2167,423,M54,Low back pain,5,false,true
+2168,1022,S93,Sprain of ankle,4,false,true
+2169,1022,E78,Disorders of lipoprotein metabolism,2,true,false
+2170,1022,I20,Angina pectoris,2,true,false
+2171,857,I10,Essential (primary) hypertension,1,true,true
+2172,857,J06,Acute upper respiratory infection,2,false,false
+2173,76,J45,Asthma,2,true,true
+2174,212,E78,Disorders of lipoprotein metabolism,1,true,true
+2175,212,Z00,General medical exam,2,false,false
+2176,1485,I10,Essential (primary) hypertension,1,true,true
+2177,1485,Z00,General medical exam,1,false,false
+2178,1077,S93,Sprain of ankle,2,false,true
+2179,1419,S93,Sprain of ankle,2,false,true
+2180,1419,J45,Asthma,5,true,false
+2181,875,I10,Essential (primary) hypertension,1,true,true
+2182,258,Z00,General medical exam,5,false,true
+2183,1131,E11,Type 2 diabetes mellitus,4,true,true
+2184,1131,I20,Angina pectoris,1,true,false
+2185,1131,Z00,General medical exam,1,false,false
+2186,1094,E11,Type 2 diabetes mellitus,4,true,true
+2187,533,J06,Acute upper respiratory infection,2,false,true
+2188,663,J45,Asthma,2,true,true
+2189,478,Z00,General medical exam,5,false,true
+2190,478,R07,Chest pain,4,false,false
+2191,852,Z00,General medical exam,4,false,true
+2192,852,I10,Essential (primary) hypertension,1,true,false
+2193,1020,E78,Disorders of lipoprotein metabolism,3,true,true
+2194,405,E11,Type 2 diabetes mellitus,5,true,true
+2195,694,I20,Angina pectoris,4,true,true
+2196,1318,I10,Essential (primary) hypertension,1,true,true
+2197,542,Z00,General medical exam,3,false,true
+2198,542,R07,Chest pain,2,false,false
+2199,295,E11,Type 2 diabetes mellitus,1,true,true
+2200,1,M54,Low back pain,1,false,true

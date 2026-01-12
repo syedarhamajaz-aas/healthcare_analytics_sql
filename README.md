@@ -2,15 +2,25 @@
 
 ### 
 
+## Database and Query Preview
+
+### Database Schema Overview
+![PostgreSQL Schema Overview](screenshots/Schema.png)
+
+### Sample Analytical Query Output
+![SQL Query Results](screenshots/Query.png)
+
+
+
 ### Overview
 
 
 
-This project is a small end-to-end healthcare analytics database built using PostgreSQL and Python. The goal of the project was to practice designing a relational schema, generating realistic synthetic data, loading it into a database, and running analytical queries to validate and explore the data.
+  This project is a small end-to-end healthcare analytics database built using PostgreSQL and Python. The goal of the project was to practice designing a relational schema, generating realistic synthetic data, loading it into a database, and running analytical queries to validate and explore the data.
 
 
 
-Rather than focusing on advanced tooling or frameworks, this project emphasizes fundamentals: schema design, referential integrity, data loading, and SQL-based analysis. It is intended as a learning project and a portfolio example rather than a production system.
+  Rather than focusing on advanced tooling or frameworks, this project emphasizes fundamentals: schema design, referential integrity, data loading, and SQL-based analysis. It is intended as a learning project and a portfolio example rather than a production system.
 
 
 
@@ -18,14 +28,15 @@ Rather than focusing on advanced tooling or frameworks, this project emphasizes 
 
 
 
-#### healthcare\_analytics\_sql
+  #### healthcare\_analytics\_sql
 
 
 
-Schema.sql        # Database schema (tables, constraints)
+  Schema.sql        # Database schema (tables, constraints)
 
-generate\_data.py      # Python script to generate synthetic seed data
+  generate\_data.py      # Python script to generate synthetic seed data
 
+<<<<<<< HEAD
 data/
 
  	patients.csv
@@ -39,14 +50,29 @@ data/
    	billing\_header.csv
 
    	billing\_line.csv
+=======
+  data/                 
+
+  &nbsp;	patients.csv
+
+  &nbsp;	providers.csv
+
+  &nbsp;  	appointments.csv
+
+  &nbsp;  	diagnoses.csv
+
+  &nbsp;  	billing\_header.csv
+
+  &nbsp;  	billing\_line.csv
+>>>>>>> b5da2d1836f6685ea47b5c1790d9cdc1727bccd3
 
 
 
-Load\_check.sql        # Sanity checks after data import
+  Load\_check.sql        # Sanity checks after data import
 
-Queries\_1.sql         # Analytical and exploratory SQL queries
+  Queries\_1.sql         # Analytical and exploratory SQL queries
 
-README.md
+  README.md
 
 
 
@@ -54,23 +80,23 @@ README.md
 
 
 
-* PostgreSQL 18
+  * PostgreSQL 18
 
 
 
-* pgAdmin 4
+  * pgAdmin 4
 
 
 
-* Python 3.13
+  * Python 3.13
 
 
 
-* SQL
+  * SQL
 
 
 
-* VS Code
+  * VS Code
 
 
 
@@ -116,31 +142,31 @@ The database models a simplified healthcare system with minimal tables. The core
 
 
 
-* Departments: Medical departments such as General Practice, Cardiology, etc.
+  * Departments: Medical departments such as General Practice, Cardiology, etc.
 
 
 
-* Patients: Basic demographic information.
+  * Patients: Basic demographic information.
 
 
 
-* Providers: Physicians, specialists, and technicians assigned to departments.
+  * Providers: Physicians, specialists, and technicians assigned to departments.
 
 
 
-* Appointments: Links patients and providers, with status and timing fields.
+  * Appointments: Links patients and providers, with status and timing fields.
 
 
 
-* Diagnoses: Diagnoses recorded per appointment, including severity and chronic flags.
+  * Diagnoses: Diagnoses recorded per appointment, including severity and chronic flags.
 
 
 
-* BillingHeader: One billing record per appointment.
+  * BillingHeader: One billing record per appointment.
 
 
 
-* BillingLine: Line-item charges linked to a billing record.
+  * BillingLine: Line-item charges linked to a billing record.
 
 
 
@@ -148,30 +174,29 @@ The schema enforces:
 
 
 
-* Foreign key relationships between tables
+  * Foreign key relationships between tables
 
 
 
-* Enum types for statuses and categories
+  * Enum types for statuses and categories
 
 
 
-* One primary diagnosis per appointment using a unique constraint
+  * One primary diagnosis per appointment using a unique constraint
 
 
 
-* Cascading deletes where appropriate
+  * Cascading deletes where appropriate
 
 
 
-* The schema was created directly inside PostgreSQL using the query editor and then saved locally as SchemaPSQL.sql for version control.
+  * The schema was created directly inside PostgreSQL using the query editor and then saved locally as SchemaPSQL.sql for version control.
 
 
 
 
 
 ### Data Generation
-
 
 
 To populate the database, I wrote a Python script called generate\_data.py.
@@ -182,27 +207,27 @@ This script:
 
 
 
-Generates realistic but synthetic healthcare data
+  Generates realistic but synthetic healthcare data
 
 
 
-Ensures foreign key relationships are respected
+  Ensures foreign key relationships are respected
 
 
 
-Produces CSV files for each table
+  Produces CSV files for each table
 
 
 
-Keeps the dataset intentionally small for readability and debugging
+  Keeps the dataset intentionally small for readability and debugging
 
 
 
-The script outputs all CSV files into the data/ directory.
+  The script outputs all CSV files into the data/ directory.
 
 
 
-This approach allowed me to separate data generation logic from database logic and regenerate the dataset easily if the schema changed.
+  This approach allowed me to separate data generation logic from database logic and regenerate the dataset easily if the schema changed.
 
 
 
@@ -224,27 +249,27 @@ Each table was imported in dependency order:
 
 
 
-Patients
+  Patients
 
 
 
-Providers
+  Providers
 
 
 
-Appointments
+  Appointments
 
 
 
-Diagnoses
+  Diagnoses
 
 
 
-BillingHeader
+  BillingHeader
 
 
 
-BillingLine
+  BillingLine
 
 
 
@@ -296,30 +321,61 @@ These queries focus on:
 
 
 
-Appointment status distribution
+  Appointment status distribution
 
 
 
-Diagnosis frequency and severity
+  Diagnosis frequency and severity
 
 
 
-No-show rates by appointment type
+  No-show rates by appointment type
 
 
 
-Billing totals and patient vs insurance payments
+  Billing totals and patient vs insurance payments
 
 
 
-Department-level insights
+  Department-level insights
 
 
 
-The purpose here was not advanced analytics, but to demonstrate the ability to reason about data using SQL and extract meaningful summaries.
+  The purpose here was not advanced analytics, but to demonstrate the ability to reason about data using SQL and extract meaningful summaries.
 
 
 
+<<<<<<< HEAD
+=======
+### 
+
+### What This Project Demonstrates
+
+
+
+  * Designing a relational schema from scratch
+
+
+
+  * Working with PostgreSQL enums, constraints, and foreign keys
+
+
+
+  * Generating synthetic data using Python
+  
+
+
+  * Importing and validating data safely
+
+
+
+  * Writing structured analytical SQL queries
+
+
+
+  * Organizing a small but complete data project
+
+>>>>>>> b5da2d1836f6685ea47b5c1790d9cdc1727bccd3
 
 
 
@@ -352,5 +408,5 @@ Finally, a small backend API layer could be built on top of the database to expo
 
 
 
-This project is intentionally simple and focused on fundamentals. The goal was to build confidence working with databases end-to-end rather than to replicate a production healthcare system.
+This project is intentionally simple and focused on fundamentals. The goal was to demonstrate confidence working with databases end-to-end rather than to replicate a production healthcare system.
 

@@ -26,19 +26,19 @@ Schema.sql        # Database schema (tables, constraints)
 
 generate\_data.py      # Python script to generate synthetic seed data
 
-data/                 
+data/
 
-&nbsp;	patients.csv
+ 	patients.csv
 
-&nbsp;	providers.csv
+ 	providers.csv
 
-&nbsp;  	appointments.csv
+   	appointments.csv
 
-&nbsp;  	diagnoses.csv
+   	diagnoses.csv
 
-&nbsp;  	billing\_header.csv
+   	billing\_header.csv
 
-&nbsp;  	billing\_line.csv
+   	billing\_line.csv
 
 
 
@@ -71,6 +71,38 @@ README.md
 
 
 * VS Code
+
+
+
+
+
+### What This Project Demonstrates
+
+
+
+* Designing a relational schema from scratch
+
+
+
+* Working with PostgreSQL enums, constraints, and foreign keys
+
+
+
+* Generating synthetic data using Python
+
+
+
+* Importing and validating data safely
+
+
+
+* Writing structured analytical SQL queries
+
+
+
+Organizing a small but complete data project
+
+
 
 
 
@@ -287,34 +319,6 @@ Department-level insights
 The purpose here was not advanced analytics, but to demonstrate the ability to reason about data using SQL and extract meaningful summaries.
 
 
-
-### 
-
-### What This Project Demonstrates
-
-
-
-* Designing a relational schema from scratch
-
-
-
-* Working with PostgreSQL enums, constraints, and foreign keys
-
-
-
-* Generating synthetic data using Python
-
-
-
-* Importing and validating data safely
-
-
-
-* Writing structured analytical SQL queries
-
-
-
-* Organizing a small but complete data project
 
 
 

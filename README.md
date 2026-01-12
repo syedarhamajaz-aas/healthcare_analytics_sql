@@ -2,6 +2,16 @@
 
 ### 
 
+## Database and Query Preview
+
+### Database Schema Overview
+![PostgreSQL Schema Overview](screenshots/Schema.png)
+
+### Sample Analytical Query Output
+![SQL Query Results](screenshots/Query.png)
+
+
+
 ### Overview
 
 

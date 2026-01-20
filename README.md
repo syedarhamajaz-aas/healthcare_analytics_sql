@@ -36,7 +36,7 @@
 
   generate\_data.py      # Python script to generate synthetic seed data
 
-<<<<<<< HEAD
+
 data/
 
  	patients.csv
@@ -50,7 +50,7 @@ data/
    	billing\_header.csv
 
    	billing\_line.csv
-=======
+
   data/                 
 
   &nbsp;	patients.csv
@@ -64,7 +64,7 @@ data/
   &nbsp;  	billing\_header.csv
 
   &nbsp;  	billing\_line.csv
->>>>>>> b5da2d1836f6685ea47b5c1790d9cdc1727bccd3
+
 
 
 
@@ -345,8 +345,7 @@ These queries focus on:
 
 
 
-<<<<<<< HEAD
-=======
+
 ### 
 
 ### What This Project Demonstrates
@@ -375,7 +374,7 @@ These queries focus on:
 
   * Organizing a small but complete data project
 
->>>>>>> b5da2d1836f6685ea47b5c1790d9cdc1727bccd3
+
 
 
 
